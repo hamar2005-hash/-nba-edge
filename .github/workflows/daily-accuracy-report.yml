@@ -1,4 +1,4 @@
-name: NBA Edge daily accuracy report
+name: NBA Edge in-app accuracy tracker
 
 on:
   schedule:
@@ -43,22 +43,6 @@ jobs:
           else
             python settle_results.py
             python accuracy_report.py --no-email
-          fi
-      - name: Send daily accuracy email
-        env:
-          NBA_EDGE_REPORT_EMAIL: ${{ secrets.NBA_EDGE_REPORT_EMAIL }}
-          NBA_EDGE_FROM_EMAIL: ${{ secrets.NBA_EDGE_FROM_EMAIL }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_SECURITY: ${{ secrets.SMTP_SECURITY }}
-          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          REPORT_DATE: ${{ inputs.report_date }}
-        run: |
-          if [ -n "$REPORT_DATE" ]; then
-            python accuracy_report.py --date "$REPORT_DATE"
-          else
-            python accuracy_report.py
           fi
       - name: Commit dashboard accuracy snapshot
         if: always()
