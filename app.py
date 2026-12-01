@@ -855,10 +855,14 @@ if REPORT_SNAPSHOT.exists():
             _market_report_rows.append({
                 "Market": _market_name,
                 "Yesterday MAE": _d.get("mae"),
+                "Yesterday bias": _d.get("bias"),
+                "Actual beat projection %": _d.get("actual_above_projection_pct"),
                 "Yesterday players": _d.get("players", 0),
                 "7-day MAE": _w.get("mae"),
+                "7-day bias": _w.get("bias"),
                 "7-day players": _w.get("players", 0),
                 "30-day MAE": _m.get("mae"),
+                "30-day bias": _m.get("bias"),
                 "30-day players": _m.get("players", 0),
             })
         st.dataframe(pd.DataFrame(_market_report_rows), width="stretch", hide_index=True)
@@ -870,6 +874,19 @@ if REPORT_SNAPSHOT.exists():
                 f"{_daily_pick.get('wins', 0)}-{_daily_pick.get('losses', 0)}-{_daily_pick.get('pushes', 0)}"
                 + (f" · {_daily_hit:.1f}% hit rate (pushes excluded)" if _daily_hit is not None else "")
             )
+            _over_pick = _daily_pick.get("by_side", {}).get("Over", {})
+            if _over_pick.get("settled", 0):
+                _over_hit = _over_pick.get("hit_rate")
+                st.caption(
+                    f"Over-only: {_over_pick.get('wins', 0)}-{_over_pick.get('losses', 0)}-{_over_pick.get('pushes', 0)}"
+                    + (f" · {_over_hit:.1f}% hit rate" if _over_hit is not None else "")
+                )
+                _over_market = _daily_pick.get("over_by_market", {})
+                if _over_market:
+                    st.dataframe(pd.DataFrame([
+                        {"Market": _name, "Over record": f"{_v['wins']}-{_v['losses']}-{_v['pushes']}", "Hit rate": _v["hit_rate"]}
+                        for _name, _v in _over_market.items()
+                    ]), width="stretch", hide_index=True)
     except Exception as _report_error:
         st.warning(f"Could not read the latest automatic accuracy report: {_report_error}")
 SETTLED = DATA / "settled_results.csv"
