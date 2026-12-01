@@ -47,15 +47,16 @@ def market_metrics(frame: pd.DataFrame) -> dict[str, dict[str, Any]]:
     for market, (error_col, projection_col, actual_col) in MARKETS.items():
         required = {projection_col, actual_col}
         if frame.empty or not required.issubset(frame.columns):
-            output[market] = {"players": 0, "mae": None, "within_3": None, "bias": None}
+            output[market] = {"players": 0, "mae": None, "within_3": None, "bias": None, "actual_above_projection_pct": None}
             continue
         valid = frame.copy()
         valid[projection_col] = pd.to_numeric(valid[projection_col], errors="coerce")
         valid[actual_col] = pd.to_numeric(valid[actual_col], errors="coerce")
         valid = valid.dropna(subset=[projection_col, actual_col])
         if valid.empty:
-            output[market] = {"players": 0, "mae": None, "within_3": None, "bias": None}
+            output[market] = {"players": 0, "mae": None, "within_3": None, "bias": None, "actual_above_projection_pct": None}
             continue
+        # Positive bias means the model projected higher than the player actually scored.
         errors = valid[projection_col] - valid[actual_col]
         absolute = errors.abs()
         output[market] = {
@@ -63,29 +64,109 @@ def market_metrics(frame: pd.DataFrame) -> dict[str, dict[str, Any]]:
             "mae": round(float(absolute.mean()), 2),
             "within_3": round(float((absolute <= 3).mean() * 100), 1),
             "bias": round(float(errors.mean()), 2),
+            "actual_above_projection_pct": round(float((errors < 0).mean() * 100), 1),
+            "actual_below_projection_pct": round(float((errors > 0).mean() * 100), 1),
         }
     return output
 
 
-def pick_metrics(frame: pd.DataFrame) -> dict[str, Any]:
-    if frame.empty or "Actual result" not in frame.columns:
-        return {"settled": 0, "wins": 0, "losses": 0, "pushes": 0, "hit_rate": None}
-    results = frame["Actual result"].astype(str).str.strip().str.title()
-    wins = int((results == "Win").sum())
-    losses = int((results == "Loss").sum())
-    pushes = int((results == "Push").sum())
-    graded = wins + losses + pushes
-    decided = wins + losses
-    return {
-        "settled": graded,
-        "wins": wins,
-        "losses": losses,
-        "pushes": pushes,
-        "hit_rate": round(wins / decided * 100, 1) if decided else None,
+def settle_prop_picks() -> int:
+    """Grade archived pre-game picks from the final settled box-score file."""
+    if not PICKS.exists() or not SETTLED.exists():
+        return 0
+    picks = _load_csv(PICKS)
+    settled = _load_csv(SETTLED)
+    if picks.empty or settled.empty:
+        return 0
+
+    actual_columns = {
+        "Points": "actual_points",
+        "Rebounds": "actual_rebounds",
+        "Assists": "actual_assists",
+        "Threes": "actual_threes",
     }
+    required_pick = {"game_date", "player", "team", "market", "side", "line", "Actual result"}
+    required_settled = {"game_date", "player", "team"}
+    if not required_pick.issubset(picks.columns) or not required_settled.issubset(settled.columns):
+        return 0
+
+    def key(row: pd.Series) -> tuple[str, str, str]:
+        player = "".join(ch for ch in str(row["player"]).lower() if ch.isalnum())
+        return (str(row["game_date"]), player, str(row["team"]).upper())
+
+    actual_lookup: dict[tuple[str, str, str, str], float] = {}
+    for _, row in settled.iterrows():
+        base = key(row)
+        for market, column in actual_columns.items():
+            if column in settled.columns and pd.notna(row.get(column)):
+                actual_lookup[(*base, market.lower())] = float(row[column])
+
+    changed = 0
+    for index, row in picks.iterrows():
+        if str(row.get("Actual result", "Pending")).strip().title() != "Pending":
+            continue
+        market = str(row.get("market", "")).strip()
+        actual = actual_lookup.get((*key(row), market.lower()))
+        line = pd.to_numeric(pd.Series([row.get("line")]), errors="coerce").iloc[0]
+        if actual is None or pd.isna(line):
+            continue
+        side = str(row.get("side", "")).strip().title()
+        if actual == float(line):
+            result = "Push"
+        elif (side == "Over" and actual > float(line)) or (side == "Under" and actual < float(line)):
+            result = "Win"
+        elif side in {"Over", "Under"}:
+            result = "Loss"
+        else:
+            continue
+        picks.at[index, "Actual result"] = result
+        if "Benchmark result" in picks.columns:
+            picks.at[index, "Benchmark result"] = result
+        changed += 1
+
+    if changed:
+        picks.to_csv(PICKS, index=False)
+    return changed
+
+
+def pick_metrics(frame: pd.DataFrame) -> dict[str, Any]:
+    def summarize(group: pd.DataFrame) -> dict[str, Any]:
+        if group.empty or "Actual result" not in group.columns:
+            return {"settled": 0, "wins": 0, "losses": 0, "pushes": 0, "hit_rate": None}
+        results = group["Actual result"].astype(str).str.strip().str.title()
+        wins = int((results == "Win").sum())
+        losses = int((results == "Loss").sum())
+        pushes = int((results == "Push").sum())
+        decided = wins + losses
+        return {
+            "settled": decided + pushes,
+            "wins": wins,
+            "losses": losses,
+            "pushes": pushes,
+            "hit_rate": round(wins / decided * 100, 1) if decided else None,
+        }
+
+    overall = summarize(frame)
+    overall["by_market"] = {}
+    overall["by_side"] = {}
+    if not frame.empty and "Actual result" in frame.columns:
+        if "market" in frame.columns:
+            overall["by_market"] = {
+                str(name): summarize(group)
+                for name, group in frame.groupby("market", dropna=False)
+            }
+        if "side" in frame.columns:
+            overall["by_side"] = {
+                str(name): summarize(group)
+                for name, group in frame.groupby("side", dropna=False)
+            }
+    return overall
 
 
 def build_report(report_date: date) -> dict[str, Any]:
+    newly_settled_picks = settle_prop_picks()
+    if newly_settled_picks:
+        print(f"Automatically settled {newly_settled_picks} archived prop picks.")
     settled = _date_frame(_load_csv(SETTLED), report_date)
     picks = _date_frame(_load_csv(PICKS), report_date)
     windows: dict[str, Any] = {}
@@ -121,21 +202,29 @@ def render_email(report: dict[str, Any]) -> tuple[str, str]:
     for market, values in daily["markets"].items():
         mae = "n/a" if values["mae"] is None else str(values["mae"])
         within = "n/a" if values["within_3"] is None else f'{values["within_3"]}%'
+        bias = "n/a" if values.get("bias") is None else f'{values["bias"]:+.2f}'
+        actual_over = "n/a" if values.get("actual_above_projection_pct") is None else f'{values["actual_above_projection_pct"]}%'
         rows.append(
             "<tr>"
             f"<td style='padding:8px;border-bottom:1px solid #ddd'>{escape(market)}</td>"
             f"<td style='padding:8px;text-align:right;border-bottom:1px solid #ddd'>{values['players']}</td>"
             f"<td style='padding:8px;text-align:right;border-bottom:1px solid #ddd'>{mae}</td>"
             f"<td style='padding:8px;text-align:right;border-bottom:1px solid #ddd'>{within}</td>"
+            f"<td style='padding:8px;text-align:right;border-bottom:1px solid #ddd'>{bias}</td>"
+            f"<td style='padding:8px;text-align:right;border-bottom:1px solid #ddd'>{actual_over}</td>"
             "</tr>"
         )
-        text_rows.append(f"{market}: {values['players']} player-markets | MAE {mae} | within 3: {within}")
+        text_rows.append(f"{market}: {values['players']} player-markets | MAE {mae} | within 3: {within} | projection bias {bias} | actual beat projection {actual_over}")
 
     pick = daily["prop_picks"]
     hit = "n/a" if pick["hit_rate"] is None else f'{pick["hit_rate"]}%'
+    over_pick = pick.get("by_side", {}).get("Over", {})
+    over_hit = "n/a" if over_pick.get("hit_rate") is None else f'{over_pick["hit_rate"]}%'
     summary = (
         f"Daily prop picks: {pick['wins']}-{pick['losses']}-{pick['pushes']} "
-        f"(hit rate {hit}, pushes excluded)."
+        f"(hit rate {hit}, pushes excluded). Over-only: "
+        f"{over_pick.get('wins', 0)}-{over_pick.get('losses', 0)}-{over_pick.get('pushes', 0)} "
+        f"(hit rate {over_hit})."
     )
     trend_lines = []
     for label, title in (("7d", "Last 7 days"), ("30d", "Last 30 days")):
@@ -161,9 +250,11 @@ def render_email(report: dict[str, Any]) -> tuple[str, str]:
     <p>{escape(status)}</p>
     <h3>Yesterday's model accuracy</h3>
     <table style="border-collapse:collapse;width:100%;max-width:680px">
-    <thead><tr><th style="text-align:left;padding:8px">Market</th><th style="text-align:right;padding:8px">Players</th><th style="text-align:right;padding:8px">MAE</th><th style="text-align:right;padding:8px">Within 3</th></tr></thead>
+    <thead><tr><th style="text-align:left;padding:8px">Market</th><th style="text-align:right;padding:8px">Players</th><th style="text-align:right;padding:8px">MAE</th><th style="text-align:right;padding:8px">Within 3</th><th style="text-align:right;padding:8px">Projection bias</th><th style="text-align:right;padding:8px">Actual beat projection</th></tr></thead>
     <tbody>{''.join(rows)}</tbody></table>
-    <p>{escape(summary)}</p><h3>Trend check</h3><ul>{''.join(trend_lines)}</ul>
+    <p>{escape(summary)}</p><h3>Over picks by market</h3>
+    <ul>{''.join(f"<li>{escape(name)}: {v['wins']}-{v['losses']}-{v['pushes']} (hit rate {'n/a' if v['hit_rate'] is None else str(v['hit_rate']) + '%'})</li>" for name, v in pick.get('by_market', {}).items())}</ul>
+    <h3>Trend check</h3><ul>{''.join(trend_lines)}</ul>
     <p style="color:#667085;font-size:12px">MAE is lower-is-better. Prop hit rate excludes pushes. Historical performance is not a guarantee of future results.</p>
     </body></html>"""
     plain = (
