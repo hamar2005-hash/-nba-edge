@@ -149,6 +149,7 @@ def pick_metrics(frame: pd.DataFrame) -> dict[str, Any]:
     overall = summarize(frame)
     overall["by_market"] = {}
     overall["by_side"] = {}
+    overall["over_by_market"] = {}
     if not frame.empty and "Actual result" in frame.columns:
         if "market" in frame.columns:
             overall["by_market"] = {
@@ -160,6 +161,12 @@ def pick_metrics(frame: pd.DataFrame) -> dict[str, Any]:
                 str(name): summarize(group)
                 for name, group in frame.groupby("side", dropna=False)
             }
+            overs = frame[frame["side"].astype(str).str.strip().str.lower() == "over"]
+            if "market" in overs.columns:
+                overall["over_by_market"] = {
+                    str(name): summarize(group)
+                    for name, group in overs.groupby("market", dropna=False)
+                }
     return overall
 
 
@@ -245,6 +252,12 @@ def render_email(report: dict[str, Any]) -> tuple[str, str]:
         if report["settlement_status"] == "settled"
         else "No settled player rows were available for this report date. The report will update after settlement data arrives."
     )
+    over_market_lines = []
+    for name, values in pick.get("over_by_market", {}).items():
+        market_hit = "n/a" if values["hit_rate"] is None else f'{values["hit_rate"]}%'
+        over_market_lines.append(
+            f"<li>{escape(name)}: {values['wins']}-{values['losses']}-{values['pushes']} (hit rate {market_hit})</li>"
+        )
     html_body = f"""<!doctype html><html><body style="font-family:Arial,sans-serif;color:#172033;line-height:1.5">
     <h2>NBA Edge daily accuracy report</h2><p><strong>{escape(report_date)}</strong></p>
     <p>{escape(status)}</p>
@@ -253,7 +266,7 @@ def render_email(report: dict[str, Any]) -> tuple[str, str]:
     <thead><tr><th style="text-align:left;padding:8px">Market</th><th style="text-align:right;padding:8px">Players</th><th style="text-align:right;padding:8px">MAE</th><th style="text-align:right;padding:8px">Within 3</th><th style="text-align:right;padding:8px">Projection bias</th><th style="text-align:right;padding:8px">Actual beat projection</th></tr></thead>
     <tbody>{''.join(rows)}</tbody></table>
     <p>{escape(summary)}</p><h3>Over picks by market</h3>
-    <ul>{''.join(f"<li>{escape(name)}: {v['wins']}-{v['losses']}-{v['pushes']} (hit rate {'n/a' if v['hit_rate'] is None else str(v['hit_rate']) + '%'})</li>" for name, v in pick.get('by_market', {}).items())}</ul>
+    <ul>{''.join(over_market_lines) if over_market_lines else '<li>No settled Over picks yet</li>'}</ul>
     <h3>Trend check</h3><ul>{''.join(trend_lines)}</ul>
     <p style="color:#667085;font-size:12px">MAE is lower-is-better. Prop hit rate excludes pushes. Historical performance is not a guarantee of future results.</p>
     </body></html>"""
