@@ -874,19 +874,42 @@ if REPORT_SNAPSHOT.exists():
                 f"{_daily_pick.get('wins', 0)}-{_daily_pick.get('losses', 0)}-{_daily_pick.get('pushes', 0)}"
                 + (f" · {_daily_hit:.1f}% hit rate (pushes excluded)" if _daily_hit is not None else "")
             )
-            _over_pick = _daily_pick.get("by_side", {}).get("Over", {})
-            if _over_pick.get("settled", 0):
-                _over_hit = _over_pick.get("hit_rate")
-                st.caption(
-                    f"Over-only: {_over_pick.get('wins', 0)}-{_over_pick.get('losses', 0)}-{_over_pick.get('pushes', 0)}"
-                    + (f" · {_over_hit:.1f}% hit rate" if _over_hit is not None else "")
-                )
-                _over_market = _daily_pick.get("over_by_market", {})
-                if _over_market:
-                    st.dataframe(pd.DataFrame([
-                        {"Market": _name, "Over record": f"{_v['wins']}-{_v['losses']}-{_v['pushes']}", "Hit rate": _v["hit_rate"]}
-                        for _name, _v in _over_market.items()
-                    ]), width="stretch", hide_index=True)
+
+        # Compare Over picks by market across rolling windows. A market is not
+        # labelled "best" unless it has a meaningful sample, so tiny samples
+        # cannot dominate the ranking after one lucky result.
+        st.markdown("**Over picks by market**")
+        _over_cols = st.columns(2)
+        for _col, _window_key, _window_label in (
+            (_over_cols[0], "7d", "Last 7 days"),
+            (_over_cols[1], "30d", "Last 30 days"),
+        ):
+            _window_picks = _report_windows.get(_window_key, {}).get("prop_picks", {})
+            _over_markets = _window_picks.get("over_by_market", {})
+            with _col:
+                st.caption(_window_label)
+                if _over_markets:
+                    _rows = []
+                    for _name, _values in _over_markets.items():
+                        _hit = _values.get("hit_rate")
+                        _rows.append({
+                            "Market": _name,
+                            "Record": f"{_values.get('wins', 0)}-{_values.get('losses', 0)}-{_values.get('pushes', 0)}",
+                            "Hit rate": f"{_hit:.1f}%" if _hit is not None else "—",
+                            "Settled": _values.get("settled", 0),
+                        })
+                    _table = pd.DataFrame(_rows)
+                    _table["_sort"] = pd.to_numeric(_table["Hit rate"].str.rstrip("%"), errors="coerce")
+                    _table = _table.sort_values(["_sort", "Settled"], ascending=[False, False]).drop(columns="_sort")
+                    st.dataframe(_table, width="stretch", hide_index=True)
+                    _qualified = [row for row in _rows if row["Settled"] >= 20 and row["Hit rate"] != "—"]
+                    if _qualified:
+                        _best = max(_qualified, key=lambda row: float(row["Hit rate"].rstrip("%")))
+                        st.caption(f"Leading market (20+ picks): {_best['Market']} at {_best['Hit rate']}")
+                    else:
+                        st.caption("Not enough settled picks yet to call a reliable leader (20+ per market).")
+                else:
+                    st.info("No settled Over picks in this window yet.")
     except Exception as _report_error:
         st.warning(f"Could not read the latest automatic accuracy report: {_report_error}")
 SETTLED = DATA / "settled_results.csv"
