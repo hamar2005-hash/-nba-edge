@@ -49,7 +49,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/settled_results.csv data/prop_pick_history.csv data/accuracy_report.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "Update daily NBA Edge accuracy report"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily NBA Edge accuracy report"
+          fi
           git pull --rebase origin main
           git push
