@@ -69,6 +69,7 @@ def get_json(url, params=None):
     return response.json()
 
 def actuals_from_summary(summary, event_id, game_date):
+    """Extract box-score actuals, including ESPN's made-attempted 3PT field."""
     rows = []
     boxscore = summary.get("boxscore", {})
     for team_block in boxscore.get("players", []):
@@ -83,12 +84,21 @@ def actuals_from_summary(summary, event_id, game_date):
                 if not person.get("displayName"):
                     continue
                 stats = dict(zip(names, values))
+
                 def number(key):
-                    raw = stats.get(key, "0")
+                    raw = stats.get(key)
+                    # ESPN's standard summary box score labels threes as "3PT"
+                    # and supplies made-attempted text such as "4-9", not "FG3M".
+                    if key == "FG3M" and raw in (None, "", "-"):
+                        three_point_line = stats.get("3PT", "0")
+                        raw = str(three_point_line).split("-", 1)[0]
+                    if raw in (None, "", "-"):
+                        return 0.0
                     try:
-                        return float(str(raw).replace(",", "").split(":")[0]) if raw not in ("", "-", None) else 0.0
+                        return float(str(raw).replace(",", "").split(":")[0])
                     except (TypeError, ValueError):
                         return 0.0
+
                 rows.append({
                     "game_date": game_date, "event_id": str(event_id),
                     "player": person["displayName"], "player_key": norm(person["displayName"]),
