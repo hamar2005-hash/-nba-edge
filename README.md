@@ -92,3 +92,15 @@ Configure these repository Actions secrets:
 The email contains daily MAE by market, sample counts, the percentage of projections within three stats, archived prop-pick W-L-P and hit rate, plus 7-day and 30-day trends. Pushes are excluded from prop hit rate. If email secrets are not configured, the workflow still updates the dashboard JSON and logs that email was skipped.
 
 You can run the workflow manually from GitHub Actions and optionally provide a report date in YYYY-MM-DD format (US Eastern).
+
+
+## UFC Edge
+
+UFC Edge is available as a set of Streamlit pages within the same app:
+
+- **UFC Edge**: upcoming event dashboard, strongest available picks, odds snapshots, live prediction tracking and model validation.
+- **UFC Fight Centre**: side-by-side fighter profiles, records, physical measurements, striking and grappling rates, recent five-fight form and historical fight-stat comparisons.
+- **UFC Predictions**: full-card winner probabilities, method-of-victory estimates and Over/Under 1.5 and 2.5 round forecasts.
+- **UFC Model Performance**: live prediction ledger, accuracy by market and event, and flat-stake profit/yield where real pre-fight prices were saved.
+
+Fight Centre profile and bout statistics are descriptive historical data. The winner model remains separate from post-fight statistics to prevent leakage. Method and round forecasts retain their benchmark warnings; a displayed probability is not automatically a betting edge.
