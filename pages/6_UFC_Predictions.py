@@ -151,8 +151,10 @@ for _, row in combined.iterrows():
         for col, key in zip(round_cols, ("Over 1.5 %", "Under 1.5 %", "Over 2.5 %", "Under 2.5 %")):
             value = row.get(key)
             col.metric(key.replace(" %", ""), f"{float(value):.1f}%" if pd.notna(value) else "—")
-        warning = row.get("Data warning") or row.get("Style data warning")
-        if pd.notna(warning) and str(warning).strip():
+        warning = row.get("Data warning")
+        if pd.isna(warning) or str(warning).strip() == "Both fighters have historical profiles":
+            warning = row.get("Style data warning")
+        if pd.notna(warning) and str(warning).strip() and str(warning).strip() != "Both fighters have historical profiles":
             st.warning(str(warning))
 
 st.divider()
