@@ -126,6 +126,46 @@ if st.session_state.get("ufc_predictions_aux"):
     )
 
 combined = winner_predictions.merge(aux_predictions, on="Bout", how="left") if not aux_predictions.empty else winner_predictions.copy()
+
+# Split the fight-level winner probability into fighter-specific method outcomes.
+# Each fighter's historical win-method profile supplies the method mix; the winner
+# model supplies the chance that the fighter wins. This is an interpretable blend,
+# not a separately trained or independently calibrated six-class model.
+def fighter_method_shares(fighter_name):
+    neutral = {"ko_win": 1/3, "sub_win": 1/3, "decision_win": 1/3}
+    profile = aux_snapshot.get(ufc_model._fighter_key(fighter_name), neutral)
+    shares = {
+        "KO/TKO": max(0.0, float(profile.get("ko_win", 1/3))),
+        "Submission": max(0.0, float(profile.get("sub_win", 1/3))),
+        "Decision": max(0.0, float(profile.get("decision_win", 1/3))),
+    }
+    total = sum(shares.values())
+    return {key: value / total for key, value in shares.items()} if total else {
+        "KO/TKO": 1/3, "Submission": 1/3, "Decision": 1/3
+    }
+
+for index, prediction in combined.iterrows():
+    names = str(prediction["Bout"]).split(" vs ", 1)
+    if len(names) != 2:
+        continue
+    fighter_a, fighter_b = names
+    probability_a = pd.to_numeric(
+        pd.Series([prediction.get(f"{fighter_a} win %")]), errors="coerce"
+    ).iloc[0]
+    probability_b = pd.to_numeric(
+        pd.Series([prediction.get(f"{fighter_b} win %")]), errors="coerce"
+    ).iloc[0]
+    if pd.isna(probability_a) or pd.isna(probability_b):
+        continue
+    shares_a, shares_b = fighter_method_shares(fighter_a), fighter_method_shares(fighter_b)
+    for method_name in ("KO/TKO", "Submission", "Decision"):
+        combined.at[index, f"{fighter_a} {method_name} win %"] = round(
+            float(probability_a) * shares_a[method_name], 1
+        )
+        combined.at[index, f"{fighter_b} {method_name} win %"] = round(
+            float(probability_b) * shares_b[method_name], 1
+        )
+
 st.divider()
 st.subheader("Full-card predictions")
 st.caption("Win probabilities are model estimates, not betting recommendations. Missing fighter history is flagged and debutant probabilities should be treated cautiously.")
@@ -143,10 +183,22 @@ for _, row in combined.iterrows():
         method = row.get("Most likely method")
         if pd.notna(method):
             method_cols = st.columns(4)
-            method_cols[0].metric("Most likely method", str(method))
+            method_cols[0].metric("Most likely fight method", str(method))
             for col, key in zip(method_cols[1:], ("KO/TKO %", "Submission %", "Decision %")):
                 value = row.get(key)
                 col.metric(key.replace(" %", ""), f"{float(value):.1f}%" if pd.notna(value) else "—")
+
+        st.markdown("**Method of victory by fighter**")
+        method_a, method_b = st.columns(2)
+        for fighter, panel in zip(fighter_names, (method_a, method_b)):
+            with panel:
+                st.caption(fighter)
+                method_tiles = st.columns(3)
+                for tile, method_name in zip(method_tiles, ("KO/TKO", "Submission", "Decision")):
+                    value = row.get(f"{fighter} {method_name} win %")
+                    tile.metric(method_name, f"{float(value):.1f}%" if pd.notna(value) else "—")
+        st.caption("Fighter-specific method estimates combine each fighter's historical win-method mix with the winner model's win probability. They are derived estimates, not separately calibrated predictions.")
+
         round_cols = st.columns(4)
         for col, key in zip(round_cols, ("Over 1.5 %", "Under 1.5 %", "Over 2.5 %", "Under 2.5 %")):
             value = row.get(key)
