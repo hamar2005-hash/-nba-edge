@@ -62,11 +62,11 @@ st.markdown("""
 <div class="ufc-hero">
   <div class="ufc-kicker">Fight analytics · Research and prediction</div>
   <div class="ufc-title">🥊 UFC EDGE</div>
-  <div class="ufc-subtitle">A new model, built and tested from the ground up.</div>
+  <div class="ufc-subtitle">Your UFC dashboard for upcoming cards, model picks and fight-night tracking.</div>
 </div>
 """, unsafe_allow_html=True)
 
-st.caption("Separate from NBA Edge and Horse Racing Edge. Full-card winner picks and value bets are shown together near the top.")
+st.caption("Your home for upcoming cards and strongest picks. Open Fight Centre for detailed scouting, Predictions for full model forecasts, and Model Performance for the live results ledger.")
 
 DATA_BASE = "https://raw.githubusercontent.com/Sam-Armstrong/UFC-Almanac/main/data"
 DATA_FILES = {
