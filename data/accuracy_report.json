@@ -1,0 +1,154 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at_utc": "2026-12-04T14:30:06Z",
+  "settlement_status": "settled",
+  "windows": {
+    "daily": {
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "settled_player_market_rows": 276,
+      "markets": {
+        "Points": {
+          "players": 69,
+          "mae": 5.92,
+          "within_3": 23.2,
+          "bias": 1.54,
+          "actual_above_projection_pct": 34.8,
+          "actual_below_projection_pct": 65.2
+        },
+        "Rebounds": {
+          "players": 69,
+          "mae": 2.18,
+          "within_3": 76.8,
+          "bias": 0.21,
+          "actual_above_projection_pct": 42.0,
+          "actual_below_projection_pct": 53.6
+        },
+        "Assists": {
+          "players": 69,
+          "mae": 1.64,
+          "within_3": 87.0,
+          "bias": 0.29,
+          "actual_above_projection_pct": 31.9,
+          "actual_below_projection_pct": 66.7
+        },
+        "Three-pointers made": {
+          "players": 69,
+          "mae": 0.92,
+          "within_3": 95.7,
+          "bias": 0.01,
+          "actual_above_projection_pct": 34.8,
+          "actual_below_projection_pct": 60.9
+        }
+      },
+      "prop_picks": {
+        "settled": 0,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "hit_rate": null,
+        "by_market": {},
+        "by_side": {},
+        "over_by_market": {}
+      }
+    },
+    "7d": {
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-03",
+      "settled_player_market_rows": 5044,
+      "markets": {
+        "Points": {
+          "players": 1261,
+          "mae": 5.21,
+          "within_3": 34.6,
+          "bias": 0.46,
+          "actual_above_projection_pct": 40.4,
+          "actual_below_projection_pct": 59.1
+        },
+        "Rebounds": {
+          "players": 1261,
+          "mae": 2.07,
+          "within_3": 77.2,
+          "bias": 0.09,
+          "actual_above_projection_pct": 41.2,
+          "actual_below_projection_pct": 57.3
+        },
+        "Assists": {
+          "players": 1261,
+          "mae": 1.49,
+          "within_3": 89.2,
+          "bias": 0.06,
+          "actual_above_projection_pct": 40.0,
+          "actual_below_projection_pct": 58.3
+        },
+        "Three-pointers made": {
+          "players": 1261,
+          "mae": 1.01,
+          "within_3": 98.7,
+          "bias": 0.78,
+          "actual_above_projection_pct": 7.9,
+          "actual_below_projection_pct": 91.6
+        }
+      },
+      "prop_picks": {
+        "settled": 0,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "hit_rate": null,
+        "by_market": {},
+        "by_side": {},
+        "over_by_market": {}
+      }
+    },
+    "30d": {
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-03",
+      "settled_player_market_rows": 13049,
+      "markets": {
+        "Points": {
+          "players": 3439,
+          "mae": 5.16,
+          "within_3": 36.8,
+          "bias": 0.41,
+          "actual_above_projection_pct": 41.1,
+          "actual_below_projection_pct": 58.3
+        },
+        "Rebounds": {
+          "players": 3439,
+          "mae": 2.08,
+          "within_3": 77.1,
+          "bias": 0.15,
+          "actual_above_projection_pct": 40.3,
+          "actual_below_projection_pct": 58.3
+        },
+        "Assists": {
+          "players": 3439,
+          "mae": 1.47,
+          "within_3": 89.7,
+          "bias": 0.05,
+          "actual_above_projection_pct": 39.9,
+          "actual_below_projection_pct": 58.6
+        },
+        "Three-pointers made": {
+          "players": 2732,
+          "mae": 1.04,
+          "within_3": 99.0,
+          "bias": 0.93,
+          "actual_above_projection_pct": 3.7,
+          "actual_below_projection_pct": 96.1
+        }
+      },
+      "prop_picks": {
+        "settled": 0,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "hit_rate": null,
+        "by_market": {},
+        "by_side": {},
+        "over_by_market": {}
+      }
+    }
+  }
+}
