@@ -135,8 +135,11 @@ for _, row in combined.iterrows():
         st.markdown(f"**{row['Bout']}**")
         c1, c2, c3 = st.columns(3)
         c1.metric(str(row["Predicted winner"]), f"{row['Confidence']:.1f}% confidence")
-        c2.metric("Fighter 1 win probability", f"{row.iloc[3]:.1f}%" if pd.notna(row.iloc[3]) else "—")
-        c3.metric("Fighter 2 win probability", f"{row.iloc[4]:.1f}%" if pd.notna(row.iloc[4]) else "—")
+        fighter_names = str(row["Bout"]).split(" vs ", 1)
+        p1 = row.get(f"{fighter_names[0]} win %") if len(fighter_names) == 2 else None
+        p2 = row.get(f"{fighter_names[1]} win %") if len(fighter_names) == 2 else None
+        c2.metric("Fighter 1 win probability", f"{float(p1):.1f}%" if pd.notna(p1) else "—")
+        c3.metric("Fighter 2 win probability", f"{float(p2):.1f}%" if pd.notna(p2) else "—")
         method = row.get("Most likely method")
         if pd.notna(method):
             method_cols = st.columns(4)
