@@ -1,5 +1,4 @@
-from pathlib import Path
-import re
+from io import BytesIO
 import unicodedata
 
 import pandas as pd
