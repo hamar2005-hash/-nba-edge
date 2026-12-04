@@ -1,0 +1,34 @@
+name: UFC Edge page syntax checks
+
+on:
+  pull_request:
+    paths:
+      - "pages/3_UFC_Edge.py"
+      - "pages/4_UFC_Fight_Centre.py"
+      - "pages/5_UFC_Model_Performance.py"
+      - "pages/6_UFC_Predictions.py"
+      - "ufc_model.py"
+  push:
+    branches: [main]
+    paths:
+      - "pages/3_UFC_Edge.py"
+      - "pages/4_UFC_Fight_Centre.py"
+      - "pages/5_UFC_Model_Performance.py"
+      - "pages/6_UFC_Predictions.py"
+      - "ufc_model.py"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile UFC Edge modules
+        run: python -m compileall -q pages ufc_model.py
