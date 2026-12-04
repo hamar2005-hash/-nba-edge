@@ -36,7 +36,7 @@ def load_csv(url):
     import requests
     response = requests.get(url, timeout=30)
     response.raise_for_status()
-    return pd.read_csv(pd.io.common.BytesIO(response.content))
+    return pd.read_csv(BytesIO(response.content))
 
 def fighter_key(value):
     value = unicodedata.normalize("NFKC", str(value)).casefold().strip()
