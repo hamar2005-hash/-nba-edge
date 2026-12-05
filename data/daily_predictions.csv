@@ -1,58 +1,64 @@
 game_date,game,game_time_utc,player,team,opponent,home,player_status,points_projection,rebounds_projection,assists_projection,threes_projection,minutes_baseline,pts_last5,pts_last10,pts_trend,reb_last5,reb_last10,reb_trend,ast_last5,ast_last10,ast_trend
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Aaron Wiggins,ATL,PHI,1,active,6.6,1.7,0.9,1.0,13.7,6.4,7.8,-1.4,1.2,2.0,-0.8,1.0,0.9,0.1
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Asa Newell,ATL,PHI,1,active,3.0,1.5,0.5,0.5,4.5,2.2,4.0,-1.8,1.0,2.2,-1.2,0.8,0.6,0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,CJ McCollum,ATL,PHI,1,active,18.6,3.4,4.1,2.2,31.0,15.4,18.5,-3.1,2.2,2.8,-0.6,5.2,5.2,0.0
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Corey Kispert,ATL,PHI,1,active,5.2,1.3,0.9,1.0,10.6,5.6,6.4,-0.8,0.6,1.6,-1.0,0.4,1.1,-0.7
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Dorian Finney-Smith,ATL,PHI,1,active,3.6,2.0,1.1,0.9,9.1,2.2,3.5,-1.3,1.6,2.4,-0.8,0.8,1.7,-0.9
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Dyson Daniels,ATL,PHI,1,active,9.0,5.6,3.6,0.8,33.6,13.4,13.2,0.2,8.2,7.5,0.7,4.8,4.4,0.4
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Jalen Johnson,ATL,PHI,1,active,17.0,8.1,4.7,1.3,34.1,17.8,20.2,-2.4,11.8,9.4,2.4,5.8,6.9,-1.1
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Jalen Wilson,ATL,PHI,1,active,7.6,3.0,1.5,1.1,25.0,10.8,10.9,-0.1,3.8,3.9,-0.1,3.0,2.0,1.0
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Jock Landale,ATL,PHI,1,active,7.1,3.4,1.5,0.8,24.2,9.6,7.5,2.1,5.8,4.2,1.6,2.4,2.1,0.3
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Luguentz Dort,ATL,PHI,1,active,7.7,2.9,1.2,1.5,21.0,9.2,7.9,1.3,2.0,2.4,-0.4,1.2,1.1,0.1
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Mouhamed Gueye,ATL,PHI,1,active,3.6,2.9,0.8,0.6,12.6,2.0,4.2,-2.2,3.2,3.8,-0.6,1.0,1.2,-0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Nickeil Alexander-Walker,ATL,PHI,1,active,16.7,3.0,3.3,2.2,36.0,26.2,24.2,2.0,3.6,3.5,0.1,3.0,3.8,-0.8
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Onyeka Okongwu,ATL,PHI,1,active,11.4,6.3,2.1,1.1,32.4,16.2,12.8,3.4,7.4,6.5,0.9,2.4,2.6,-0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,RayJ Dennis,ATL,PHI,1,active,2.2,1.0,0.9,0.4,3.4,0.0,1.5,-1.5,0.8,0.8,0.0,1.0,0.7,0.3
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Adem Bona,PHI,ATL,0,active,3.9,3.3,0.7,0.1,16.8,6.0,5.7,0.3,3.4,3.8,-0.4,0.8,0.7,0.1
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Anfernee Simons,PHI,ATL,0,active,16.4,2.5,3.4,2.7,31.2,17.4,17.5,-0.1,3.0,2.6,0.4,3.6,2.7,0.9
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Ariel Hukporti,PHI,ATL,0,active,2.9,2.3,0.6,0.1,7.3,4.2,2.3,1.9,3.2,2.5,0.7,0.8,0.6,0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Caleb Love,PHI,ATL,0,active,6.9,1.1,1.9,1.4,10.6,6.0,8.0,-2.0,0.0,1.0,-1.0,2.2,2.4,-0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Dean Wade,PHI,ATL,0,active,4.9,3.2,1.1,1.1,21.6,5.2,6.1,-0.9,3.8,4.2,-0.4,1.8,1.2,0.6
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Dominick Barlow,PHI,ATL,0,active,4.8,3.3,1.0,0.2,22.5,5.0,4.7,0.3,6.2,5.2,1.0,0.6,1.4,-0.8
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Jabari Walker,PHI,ATL,0,active,3.0,1.8,0.5,0.4,5.7,1.8,4.0,-2.2,1.6,1.9,-0.3,0.4,0.7,-0.3
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Jaylen Brown,PHI,ATL,0,active,27.2,5.9,4.2,1.8,37.2,31.8,32.2,-0.4,6.2,6.5,-0.3,5.2,5.5,-0.3
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Joel Embiid,PHI,ATL,0,active,28.3,8.4,4.0,1.3,32.6,27.0,29.4,-2.4,8.6,8.1,0.5,4.6,4.5,0.1
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Justin Edwards,PHI,ATL,0,active,4.0,1.1,0.7,0.7,10.6,2.6,4.3,-1.7,0.8,0.5,0.3,0.4,0.6,-0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Kentavious Caldwell-Pope,PHI,ATL,0,active,8.9,2.2,1.9,1.1,22.9,11.4,9.2,2.2,2.4,2.7,-0.3,1.6,2.1,-0.5
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,LeBron James,PHI,ATL,0,active,21.9,7.0,7.8,1.3,31.6,22.2,19.3,2.9,6.8,7.4,-0.6,9.2,8.9,0.3
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Rayan Rupert,PHI,ATL,0,active,8.7,4.3,1.8,1.2,32.7,13.4,12.2,1.2,7.0,6.1,0.9,3.8,2.3,1.5
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Tacko Fall,PHI,ATL,0,active,2.4,2.5,0.4,0.1,7.6,2.0,1.3,0.7,3.4,2.4,1.0,0.4,0.2,0.2
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,Tyrese Maxey,PHI,ATL,0,active,23.0,3.2,5.1,2.3,35.7,23.0,24.8,-1.8,4.2,4.1,0.1,5.4,6.4,-1.0
-2026-12-04,Philadelphia 76ers at Atlanta Hawks,2026-12-05T00:00Z,VJ Edgecombe,PHI,ATL,0,active,14.4,5.0,4.0,1.8,38.3,15.4,18.3,-2.9,6.2,5.2,1.0,4.0,4.8,-0.8
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Caleb Martin,DAL,SA,1,active,4.4,2.4,0.8,0.6,14.4,2.6,6.0,-3.4,2.8,2.7,0.1,0.6,0.8,-0.2
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Cooper Flagg,DAL,SA,1,active,23.5,6.6,4.4,1.1,33.8,33.0,27.8,5.2,8.0,6.9,1.1,5.0,4.7,0.3
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Daniel Gafford,DAL,SA,1,active,11.2,7.2,1.2,0.1,22.3,12.4,15.5,-3.1,7.0,9.1,-2.1,1.8,1.5,0.3
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Dereck Lively II,DAL,SA,1,active,4.7,5.0,1.2,0.1,17.3,4.4,4.8,-0.4,6.2,5.2,1.0,1.6,1.2,0.4
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Jett Howard,DAL,SA,1,active,4.3,1.2,0.7,0.8,13.6,6.6,6.4,0.2,1.0,1.3,-0.3,0.8,0.6,0.2
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Kyrie Irving,DAL,SA,1,active,25.1,4.7,4.3,2.5,36.9,28.6,28.1,0.5,5.6,5.8,-0.2,4.0,4.1,-0.1
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Marcus Sasser,DAL,SA,1,active,3.9,0.9,1.8,0.8,8.8,2.4,4.1,-1.7,1.0,1.0,0.0,1.4,2.2,-0.8
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Max Christie,DAL,SA,1,active,8.7,2.6,1.4,1.5,29.1,13.6,10.3,3.3,2.8,2.7,0.1,2.0,1.6,0.4
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Moussa Cisse,DAL,SA,1,active,4.6,5.4,0.7,0.1,21.8,6.4,4.9,1.5,9.8,7.3,2.5,0.2,0.2,0.0
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Naji Marshall,DAL,SA,1,active,13.8,4.1,3.5,0.9,30.4,15.8,18.5,-2.7,4.6,4.8,-0.2,4.4,4.7,-0.3
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,P.J. Washington,DAL,SA,1,active,13.7,6.3,1.4,1.5,32.6,15.4,14.3,1.1,7.6,7.9,-0.3,0.8,1.2,-0.4
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Santi Aldama,DAL,SA,1,active,11.0,5.2,2.1,1.2,28.8,14.8,13.3,1.5,6.4,6.7,-0.3,3.2,3.0,0.2
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Walter Clayton Jr.,DAL,SA,1,active,6.8,2.0,4.0,1.2,26.2,11.6,10.6,1.0,2.2,2.3,-0.1,6.6,5.0,1.6
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Zaccharie Risacher,DAL,SA,1,active,5.4,2.6,0.6,1.1,13.3,4.4,7.1,-2.7,2.4,2.9,-0.5,0.4,0.2,0.2
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Carter Bryant,SA,DAL,0,active,4.0,2.2,0.8,0.7,15.3,7.2,5.1,2.1,2.8,2.7,0.1,1.4,1.3,0.1
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,David Jones Garcia,SA,DAL,0,active,2.5,1.1,1.3,0.2,5.9,1.8,3.2,-1.4,0.6,1.2,-0.6,1.2,1.8,-0.6
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,De'Aaron Fox,SA,DAL,0,active,18.5,3.8,5.3,1.5,31.5,18.4,15.0,3.4,3.6,3.2,0.4,6.0,5.9,0.1
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Devin Vassell,SA,DAL,0,active,13.0,3.8,2.3,1.8,31.1,12.0,11.5,0.5,5.8,5.1,0.7,2.2,2.7,-0.5
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Dylan Harper,SA,DAL,0,active,9.6,3.1,3.5,0.8,26.1,14.8,14.5,0.3,3.6,3.6,0.0,4.4,4.4,0.0
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Harrison Barnes,SA,DAL,0,active,7.9,2.1,1.3,1.3,21.7,7.4,8.0,-0.6,1.2,1.9,-0.7,1.2,1.3,-0.1
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Jordan McLaughlin,SA,DAL,0,active,2.5,1.0,1.3,0.4,7.5,2.2,2.3,-0.1,1.0,0.9,0.1,0.4,1.3,-0.9
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Julian Champagnie,SA,DAL,0,active,9.1,4.6,1.5,1.7,27.9,10.8,10.9,-0.1,6.6,6.1,0.5,2.4,1.9,0.5
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Keldon Johnson,SA,DAL,0,active,15.0,4.6,1.6,1.5,24.2,14.6,15.1,-0.5,6.2,4.9,1.3,1.0,1.6,-0.6
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Luke Kornet,SA,DAL,0,active,4.9,3.9,1.5,0.1,21.1,7.6,5.9,1.7,4.8,5.5,-0.7,2.8,2.1,0.7
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Stephon Castle,SA,DAL,0,active,15.8,4.8,6.7,1.1,34.1,19.0,17.7,1.3,6.8,6.2,0.6,9.6,9.3,0.3
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Tobias Harris,SA,DAL,0,active,12.2,5.0,2.4,1.1,22.5,10.2,13.0,-2.8,4.0,4.9,-0.9,2.4,3.6,-1.2
-2026-12-04,San Antonio Spurs at Dallas Mavericks,2026-12-05T02:30Z,Victor Wembanyama,SA,DAL,0,active,23.2,11.9,3.5,1.5,28.8,31.2,27.3,3.9,14.4,13.0,1.4,4.2,3.8,0.4
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Amari Williams,BOS,DET,0,active,2.0,1.6,0.4,0.1,4.0,1.2,0.8,0.4,1.8,1.9,-0.1,0.4,0.5,-0.1
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Baylor Scheierman,BOS,DET,0,active,5.6,2.5,1.3,1.1,20.5,7.8,7.8,0.0,3.0,3.1,-0.1,1.2,1.8,-0.6
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Derrick White,BOS,DET,0,active,11.8,3.6,3.7,1.8,34.8,10.6,11.1,-0.5,3.8,4.1,-0.3,3.8,3.8,0.0
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Devin Carter,BOS,DET,0,active,9.8,3.5,2.7,1.2,29.0,15.6,14.8,0.8,5.6,4.9,0.7,4.0,3.6,0.4
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Hugo Gonzalez,BOS,DET,0,active,2.5,2.1,0.4,0.4,6.4,2.0,2.1,-0.1,1.8,2.4,-0.6,0.0,0.2,-0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Jayson Tatum,BOS,DET,0,active,23.1,8.6,5.3,2.7,34.2,25.2,22.4,2.8,10.4,10.6,-0.2,7.8,5.5,2.3
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Jordan Walsh,BOS,DET,0,active,4.0,2.2,0.6,0.7,16.5,6.2,5.5,0.7,2.4,3.0,-0.6,0.6,0.9,-0.3
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Luka Garza,BOS,DET,0,active,6.3,3.5,0.8,0.7,16.8,10.0,11.0,-1.0,4.4,4.8,-0.4,1.2,1.0,0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Mike Conley,BOS,DET,0,active,5.9,1.6,2.7,1.3,19.9,7.2,4.1,3.1,1.4,1.5,-0.1,2.6,2.9,-0.3
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Mitchell Robinson,BOS,DET,0,active,5.5,7.1,0.7,0.1,20.2,7.4,7.3,0.1,7.6,8.4,-0.8,0.4,0.6,-0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Neemias Queta,BOS,DET,0,active,7.7,6.6,1.6,0.1,28.9,15.0,12.6,2.4,8.6,8.8,-0.2,2.8,2.4,0.4
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Paul George,BOS,DET,0,active,19.3,5.1,3.8,2.3,32.3,17.4,21.4,-4.0,4.8,5.4,-0.6,3.4,3.6,-0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Payton Pritchard,BOS,DET,0,active,12.3,2.7,3.2,1.9,30.4,16.4,18.6,-2.2,2.8,3.2,-0.4,4.4,3.6,0.8
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Ron Harper Jr.,BOS,DET,0,active,3.2,1.1,0.5,0.6,6.8,2.8,4.1,-1.3,1.0,1.0,0.0,0.6,0.6,0.0
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Sam Hauser,BOS,DET,0,active,7.3,2.7,1.1,1.6,25.7,11.0,9.0,2.0,3.6,3.4,0.2,1.8,1.2,0.6
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Ausar Thompson,DET,BOS,1,active,8.2,5.1,2.8,0.1,26.9,10.2,9.9,0.3,5.2,5.4,-0.2,5.4,4.2,1.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Cade Cunningham,DET,BOS,1,active,19.2,4.5,8.5,1.4,25.2,16.6,17.4,-0.8,4.0,3.9,0.1,8.2,10.1,-1.9
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Chaz Lanier,DET,BOS,1,active,2.7,1.0,0.5,0.6,7.5,1.0,1.3,-0.3,0.6,0.4,0.2,0.4,0.3,0.1
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Daniss Jenkins,DET,BOS,1,active,10.8,2.8,5.4,1.0,27.8,15.0,16.2,-1.2,3.4,3.9,-0.5,7.6,7.2,0.4
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Duncan Robinson,DET,BOS,1,active,10.1,2.0,1.8,2.3,26.1,16.8,14.8,2.0,2.2,2.6,-0.4,2.2,2.3,-0.1
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Elijah Harkless,DET,BOS,1,active,8.9,2.2,3.0,1.4,34.4,13.6,12.0,1.6,3.0,2.8,0.2,5.4,4.2,1.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Isaac Jones,DET,BOS,1,active,2.1,1.2,0.4,0.1,2.3,1.0,1.1,-0.1,0.6,1.2,-0.6,0.0,0.2,-0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Isaiah Joe,DET,BOS,1,active,7.1,1.3,0.7,1.8,13.8,11.2,10.7,0.5,1.2,1.8,-0.6,0.2,0.9,-0.7
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Jalen Duren,DET,BOS,1,active,16.5,10.1,2.7,0.1,31.7,21.6,21.7,-0.1,9.6,10.2,-0.6,3.4,3.6,-0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Javonte Green,DET,BOS,1,active,5.7,3.1,0.7,0.9,18.0,8.2,8.1,0.1,4.0,3.4,0.6,0.4,0.8,-0.4
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,John Collins,DET,BOS,1,active,13.3,5.7,1.2,0.9,23.2,12.8,11.6,1.2,5.6,5.1,0.5,1.2,1.1,0.1
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Kevin Huerter,DET,BOS,1,active,9.5,2.8,2.3,1.5,23.0,9.4,11.2,-1.8,3.4,3.1,0.3,3.8,3.3,0.5
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Paul Reed,DET,BOS,1,active,6.1,3.7,0.9,0.2,14.1,7.4,9.4,-2.0,5.4,4.9,0.5,0.8,1.6,-0.8
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Ronald Holland II,DET,BOS,1,active,6.0,2.8,0.9,0.7,19.3,11.0,7.7,3.3,2.8,2.9,-0.1,0.6,0.9,-0.3
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Taurean Prince,DET,BOS,1,active,8.3,3.4,2.1,2.0,29.4,17.2,13.3,3.9,5.2,4.9,0.3,3.2,3.0,0.2
+2026-12-05,Boston Celtics at Detroit Pistons,2026-12-06T00:30Z,Tolu Smith,DET,BOS,1,active,2.9,2.9,0.6,0.1,7.2,2.8,3.4,-0.6,2.2,3.2,-1.0,1.0,0.9,0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Cam Spencer,MEM,POR,0,active,8.0,1.7,4.1,1.2,24.7,7.6,10.0,-2.4,2.0,1.8,0.2,6.8,5.4,1.4
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Cedric Coward,MEM,POR,0,active,11.3,4.6,2.3,1.2,24.1,14.6,13.4,1.2,3.8,3.4,0.4,2.2,2.5,-0.3
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,GG Jackson,MEM,POR,0,active,13.1,3.9,1.4,1.4,24.6,17.6,18.9,-1.3,4.0,4.3,-0.3,2.0,1.6,0.4
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Isaiah Stewart,MEM,POR,0,active,6.9,4.7,1.0,0.5,17.9,8.0,8.8,-0.8,4.2,3.8,0.4,1.2,1.1,0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Jahmai Mashack,MEM,POR,0,active,7.1,3.1,2.7,0.8,31.0,9.0,8.3,0.7,5.2,4.2,1.0,4.8,3.7,1.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Javon Small,MEM,POR,0,active,8.4,2.7,3.2,1.3,24.3,11.0,13.5,-2.5,2.8,3.5,-0.7,4.4,4.1,0.3
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Jaylen Wells,MEM,POR,0,active,10.4,2.7,1.1,1.7,24.7,13.0,14.4,-1.4,2.0,2.3,-0.3,0.8,0.9,-0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Jerami Grant,MEM,POR,0,active,17.4,3.5,2.1,1.9,30.0,16.8,18.9,-2.1,3.2,3.5,-0.3,1.6,1.8,-0.2
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Kris Murray,MEM,POR,0,active,4.5,2.7,1.6,0.6,21.0,4.6,5.5,-0.9,3.6,3.0,0.6,2.2,2.4,-0.2
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Lawson Lovering,MEM,POR,0,active,7.4,3.3,1.5,0.9,,,,,,,,,,
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Olivier-Maxence Prosper,MEM,POR,0,active,8.9,3.2,1.0,1.0,21.5,18.0,15.4,2.6,4.6,4.4,0.2,1.2,1.0,0.2
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Quinten Post,MEM,POR,0,active,6.6,3.6,1.4,1.1,21.3,10.6,9.1,1.5,3.6,5.1,-1.5,2.0,1.5,0.5
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Scotty Pippen Jr.,MEM,POR,0,active,8.4,2.4,3.9,1.0,21.3,10.6,11.4,-0.8,2.6,2.0,0.6,5.0,5.1,-0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Taylor Hendricks,MEM,POR,0,active,7.0,3.5,0.9,1.2,22.5,6.4,9.6,-3.2,4.8,4.0,0.8,0.4,0.8,-0.4
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Ty Jerome,MEM,POR,0,active,13.5,2.3,3.7,1.7,24.4,21.4,19.8,1.6,3.0,3.2,-0.2,6.8,5.9,0.9
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Zach Edey,MEM,POR,0,active,9.1,8.6,1.1,0.1,30.8,17.4,13.8,3.6,14.8,11.2,3.6,0.8,0.9,-0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Branden Carlson,POR,MEM,1,active,4.8,2.9,0.7,0.9,13.4,9.2,5.7,3.5,4.2,3.3,0.9,1.4,0.9,0.5
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Chris Youngblood,POR,MEM,1,active,3.2,1.2,0.6,0.7,8.0,3.6,3.3,0.3,0.8,0.9,-0.1,1.0,0.6,0.4
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Damian Lillard,POR,MEM,1,active,22.7,4.2,6.3,2.8,34.3,20.6,23.3,-2.7,5.0,5.0,0.0,7.0,5.8,1.2
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Deni Avdija,POR,MEM,1,active,20.7,5.9,4.7,1.3,36.6,28.8,24.3,4.5,6.6,6.4,0.2,6.6,6.7,-0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Donovan Clingan,POR,MEM,1,active,8.6,9.0,1.5,1.0,27.4,11.0,10.6,0.4,9.8,11.4,-1.6,2.0,1.5,0.5
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Ja Morant,POR,MEM,1,active,20.4,3.7,7.5,1.3,29.2,23.6,18.5,5.1,2.8,2.8,0.0,8.8,7.8,1.0
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Jayson Kent,POR,MEM,1,active,2.5,1.3,0.4,0.4,5.0,2.5,2.5,0.0,1.2,1.2,0.0,0.0,0.0,0.0
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,John Tonje,POR,MEM,1,active,2.0,0.9,0.4,0.2,2.3,0.4,0.4,0.0,0.4,0.4,0.0,0.2,0.2,0.0
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Jrue Holiday,POR,MEM,1,active,15.0,4.3,5.5,2.3,34.0,19.6,16.5,3.1,6.0,5.0,1.0,6.4,5.2,1.2
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Micah Potter,POR,MEM,1,active,7.6,4.7,1.2,1.0,22.4,13.4,11.9,1.5,8.2,6.3,1.9,1.6,1.5,0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Robert Williams III,POR,MEM,1,active,5.5,6.4,0.9,0.1,18.7,7.0,6.7,0.3,7.8,7.3,0.5,1.2,0.8,0.4
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Scoot Henderson,POR,MEM,1,active,12.2,2.5,3.4,1.5,30.6,15.2,15.5,-0.3,2.2,2.5,-0.3,2.6,3.3,-0.7
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Shaedon Sharpe,POR,MEM,1,active,15.1,3.5,2.2,1.9,23.8,15.0,19.0,-4.0,2.4,4.2,-1.8,2.2,2.3,-0.1
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Sidy Cissoko,POR,MEM,1,active,2.5,1.1,0.8,0.4,7.2,1.2,2.1,-0.9,0.6,1.7,-1.1,0.6,1.4,-0.8
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Toumani Camara,POR,MEM,1,active,11.7,4.8,1.9,2.3,35.6,18.6,18.5,0.1,4.2,4.4,-0.2,2.0,2.0,0.0
+2026-12-05,Memphis Grizzlies at Portland Trail Blazers,2026-12-06T03:00Z,Vit Krejci,POR,MEM,1,active,4.8,2.7,1.4,1.2,16.4,4.2,6.4,-2.2,3.8,3.6,0.2,1.8,1.9,-0.1
