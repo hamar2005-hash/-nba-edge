@@ -5238,3 +5238,61 @@ game_date,game,game_time_utc,player,team,opponent,home,player_status,points_proj
 2026-12-07,Golden State Warriors at New Orleans Pelicans,2026-12-08T01:00Z,Trey Murphy III,NO,GS,1,active,17.0,4.4,2.7,37.1,19.0,20.0,-1.0,6.4,5.9,0.5,2.2,3.6,-1.4,2.5
 2026-12-07,Golden State Warriors at New Orleans Pelicans,2026-12-08T01:00Z,Yves Missi,NO,GS,1,active,5.3,6.2,1.3,21.0,5.8,5.6,0.2,5.0,6.6,-1.6,1.0,2.0,-1.0,0.1
 2026-12-07,Golden State Warriors at New Orleans Pelicans,2026-12-08T01:00Z,Zion Williamson,NO,GS,1,active,18.7,6.0,3.4,28.7,17.8,19.2,-1.4,4.8,4.7,0.1,3.0,2.7,0.3,0.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Aaron Wiggins,ATL,BOS,1,active,6.6,1.7,0.9,13.7,6.4,7.8,-1.4,1.2,2.0,-0.8,1.0,0.9,0.1,1.0
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Asa Newell,ATL,BOS,1,active,3.0,1.5,0.5,4.5,2.2,4.0,-1.8,1.0,2.2,-1.2,0.8,0.6,0.2,0.5
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,CJ McCollum,ATL,BOS,1,active,18.6,3.4,4.1,31.0,15.4,18.5,-3.1,2.2,2.8,-0.6,5.2,5.2,0.0,2.2
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Corey Kispert,ATL,BOS,1,active,5.2,1.3,0.9,10.6,5.6,6.4,-0.8,0.6,1.6,-1.0,0.4,1.1,-0.7,1.0
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Dorian Finney-Smith,ATL,BOS,1,active,3.6,2.0,1.1,9.1,2.2,3.5,-1.3,1.6,2.4,-0.8,0.8,1.7,-0.9,0.9
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Dyson Daniels,ATL,BOS,1,active,9.0,5.6,3.6,33.6,13.4,13.2,0.2,8.2,7.5,0.7,4.8,4.4,0.4,0.8
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Jalen Johnson,ATL,BOS,1,active,17.0,8.1,4.7,34.1,17.8,20.2,-2.4,11.8,9.4,2.4,5.8,6.9,-1.1,1.3
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Jalen Wilson,ATL,BOS,1,active,7.6,3.0,1.5,25.0,10.8,10.9,-0.1,3.8,3.9,-0.1,3.0,2.0,1.0,1.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Jock Landale,ATL,BOS,1,active,7.1,3.4,1.5,24.2,9.6,7.5,2.1,5.8,4.2,1.6,2.4,2.1,0.3,0.8
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Luguentz Dort,ATL,BOS,1,active,7.7,2.9,1.2,21.0,9.2,7.9,1.3,2.0,2.4,-0.4,1.2,1.1,0.1,1.5
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Mouhamed Gueye,ATL,BOS,1,active,3.6,2.9,0.8,12.6,2.0,4.2,-2.2,3.2,3.8,-0.6,1.0,1.2,-0.2,0.6
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Nickeil Alexander-Walker,ATL,BOS,1,active,16.7,3.0,3.3,36.0,26.2,24.2,2.0,3.6,3.5,0.1,3.0,3.8,-0.8,2.2
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Onyeka Okongwu,ATL,BOS,1,active,11.4,6.3,2.1,32.4,16.2,12.8,3.4,7.4,6.5,0.9,2.4,2.6,-0.2,1.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,RayJ Dennis,ATL,BOS,1,active,2.2,1.0,0.9,3.4,0.0,1.5,-1.5,0.8,0.8,0.0,1.0,0.7,0.3,0.4
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Amari Williams,BOS,ATL,0,active,2.0,1.6,0.4,4.0,1.2,0.8,0.4,1.8,1.9,-0.1,0.4,0.5,-0.1,0.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Baylor Scheierman,BOS,ATL,0,active,5.6,2.5,1.3,20.5,7.8,7.8,0.0,3.0,3.1,-0.1,1.2,1.8,-0.6,1.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Derrick White,BOS,ATL,0,active,11.8,3.6,3.7,34.8,10.6,11.1,-0.5,3.8,4.1,-0.3,3.8,3.8,0.0,1.8
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Devin Carter,BOS,ATL,0,active,9.8,3.5,2.7,29.0,15.6,14.8,0.8,5.6,4.9,0.7,4.0,3.6,0.4,1.2
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Hugo Gonzalez,BOS,ATL,0,active,2.5,2.1,0.4,6.4,2.0,2.1,-0.1,1.8,2.4,-0.6,0.0,0.2,-0.2,0.4
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Jayson Tatum,BOS,ATL,0,active,23.1,8.6,5.3,34.2,25.2,22.4,2.8,10.4,10.6,-0.2,7.8,5.5,2.3,2.7
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Jordan Walsh,BOS,ATL,0,active,4.0,2.2,0.6,16.5,6.2,5.5,0.7,2.4,3.0,-0.6,0.6,0.9,-0.3,0.7
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Luka Garza,BOS,ATL,0,active,6.3,3.5,0.8,16.8,10.0,11.0,-1.0,4.4,4.8,-0.4,1.2,1.0,0.2,0.7
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Mike Conley,BOS,ATL,0,active,5.9,1.6,2.7,19.9,7.2,4.1,3.1,1.4,1.5,-0.1,2.6,2.9,-0.3,1.3
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Mitchell Robinson,BOS,ATL,0,active,5.5,7.1,0.7,20.2,7.4,7.3,0.1,7.6,8.4,-0.8,0.4,0.6,-0.2,0.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Neemias Queta,BOS,ATL,0,active,7.7,6.6,1.6,28.9,15.0,12.6,2.4,8.6,8.8,-0.2,2.8,2.4,0.4,0.1
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Paul George,BOS,ATL,0,active,19.3,5.1,3.8,32.3,17.4,21.4,-4.0,4.8,5.4,-0.6,3.4,3.6,-0.2,2.3
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Payton Pritchard,BOS,ATL,0,active,12.3,2.7,3.2,30.4,16.4,18.6,-2.2,2.8,3.2,-0.4,4.4,3.6,0.8,1.9
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Ron Harper Jr.,BOS,ATL,0,active,3.2,1.1,0.5,6.8,2.8,4.1,-1.3,1.0,1.0,0.0,0.6,0.6,0.0,0.6
+2026-12-08,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,Sam Hauser,BOS,ATL,0,active,7.3,2.7,1.1,25.7,11.0,9.0,2.0,3.6,3.4,0.2,1.8,1.2,0.6,1.6
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Cam Spencer,MEM,SA,1,active,8.0,1.7,4.1,24.7,7.6,10.0,-2.4,2.0,1.8,0.2,6.8,5.4,1.4,1.3
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Cedric Coward,MEM,SA,1,active,11.3,4.6,2.3,24.1,14.6,13.4,1.2,3.8,3.4,0.4,2.2,2.5,-0.3,1.2
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,GG Jackson,MEM,SA,1,active,13.1,3.9,1.4,24.6,17.6,18.9,-1.3,4.0,4.3,-0.3,2.0,1.6,0.4,1.4
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Isaiah Stewart,MEM,SA,1,active,7.0,4.7,1.0,17.9,8.0,8.8,-0.8,4.2,3.8,0.4,1.2,1.1,0.1,0.5
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Jahmai Mashack,MEM,SA,1,active,7.1,3.1,2.7,31.0,9.0,8.3,0.7,5.2,4.2,1.0,4.8,3.7,1.1,0.8
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Javon Small,MEM,SA,1,active,8.4,2.7,3.2,24.3,11.0,13.5,-2.5,2.8,3.5,-0.7,4.4,4.1,0.3,1.3
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Jaylen Wells,MEM,SA,1,active,10.4,2.7,1.1,24.7,13.0,14.4,-1.4,2.0,2.3,-0.3,0.8,0.9,-0.1,1.8
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Jerami Grant,MEM,SA,1,active,17.4,3.5,2.1,30.0,16.8,18.9,-2.1,3.2,3.5,-0.3,1.6,1.8,-0.2,2.0
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Kris Murray,MEM,SA,1,active,4.5,2.7,1.6,21.0,4.6,5.5,-0.9,3.6,3.0,0.6,2.2,2.4,-0.2,0.6
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Lawson Lovering,MEM,SA,1,active,7.5,3.3,1.5,,,,,,,,,,,0.9
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Olivier-Maxence Prosper,MEM,SA,1,active,8.9,3.2,1.0,21.5,18.0,15.4,2.6,4.6,4.4,0.2,1.2,1.0,0.2,1.0
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Quinten Post,MEM,SA,1,active,6.6,3.6,1.4,21.3,10.6,9.1,1.5,3.6,5.1,-1.5,2.0,1.5,0.5,1.1
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Scotty Pippen Jr.,MEM,SA,1,active,8.4,2.4,3.9,21.3,10.6,11.4,-0.8,2.6,2.0,0.6,5.0,5.1,-0.1,1.0
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Taylor Hendricks,MEM,SA,1,active,7.0,3.5,0.9,22.5,6.4,9.6,-3.2,4.8,4.0,0.8,0.4,0.8,-0.4,1.2
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Ty Jerome,MEM,SA,1,active,13.6,2.3,3.8,24.4,21.4,19.8,1.6,3.0,3.2,-0.2,6.8,5.9,0.9,1.8
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Zach Edey,MEM,SA,1,active,9.2,8.6,1.0,30.8,17.4,13.8,3.6,14.8,11.2,3.6,0.8,0.9,-0.1,0.1
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Carter Bryant,SA,MEM,0,active,4.0,2.2,0.8,15.3,7.2,5.1,2.1,2.8,2.7,0.1,1.4,1.3,0.1,0.7
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,David Jones Garcia,SA,MEM,0,active,2.5,1.1,1.3,5.9,1.8,3.2,-1.4,0.6,1.2,-0.6,1.2,1.8,-0.6,0.2
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,De'Aaron Fox,SA,MEM,0,active,18.5,3.8,5.3,31.5,18.4,15.0,3.4,3.6,3.2,0.4,6.0,5.9,0.1,1.5
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Devin Vassell,SA,MEM,0,active,13.0,3.8,2.3,31.1,12.0,11.5,0.5,5.8,5.1,0.7,2.2,2.7,-0.5,1.8
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Dylan Harper,SA,MEM,0,active,9.6,3.1,3.5,26.1,14.8,14.5,0.3,3.6,3.6,0.0,4.4,4.4,0.0,0.8
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Harrison Barnes,SA,MEM,0,active,7.9,2.1,1.3,21.7,7.4,8.0,-0.6,1.2,1.9,-0.7,1.2,1.3,-0.1,1.3
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Jordan McLaughlin,SA,MEM,0,active,2.5,1.0,1.3,7.5,2.2,2.3,-0.1,1.0,0.9,0.1,0.4,1.3,-0.9,0.4
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Julian Champagnie,SA,MEM,0,active,9.1,4.6,1.5,27.9,10.8,10.9,-0.1,6.6,6.1,0.5,2.4,1.9,0.5,1.7
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Keldon Johnson,SA,MEM,0,active,15.0,4.6,1.6,24.2,14.6,15.1,-0.5,6.2,4.9,1.3,1.0,1.6,-0.6,1.5
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Luke Kornet,SA,MEM,0,active,4.9,3.9,1.5,21.1,7.6,5.9,1.7,4.8,5.5,-0.7,2.8,2.1,0.7,0.1
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Stephon Castle,SA,MEM,0,active,15.8,4.8,6.7,34.1,19.0,17.7,1.3,6.8,6.2,0.6,9.6,9.3,0.3,1.1
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Tobias Harris,SA,MEM,0,active,12.2,5.0,2.4,22.5,10.2,13.0,-2.8,4.0,4.9,-0.9,2.4,3.6,-1.2,1.1
+2026-12-08,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,Victor Wembanyama,SA,MEM,0,active,23.2,11.9,3.5,28.8,31.2,27.3,3.9,14.4,13.0,1.4,4.2,3.8,0.4,1.5
