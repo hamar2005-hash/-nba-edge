@@ -1,44 +1,44 @@
 {
-  "report_date": "2026-12-20",
-  "generated_at_utc": "2026-12-21T21:40:48Z",
+  "report_date": "2026-12-21",
+  "generated_at_utc": "2026-12-22T19:55:26Z",
   "settlement_status": "settled",
   "windows": {
     "daily": {
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "settled_player_market_rows": 908,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "settled_player_market_rows": 904,
       "markets": {
         "Points": {
-          "players": 227,
-          "mae": 5.33,
-          "within_3": 29.1,
-          "bias": 0.59,
-          "actual_above_projection_pct": 39.2,
-          "actual_below_projection_pct": 60.4
+          "players": 226,
+          "mae": 4.81,
+          "within_3": 39.8,
+          "bias": 0.41,
+          "actual_above_projection_pct": 41.2,
+          "actual_below_projection_pct": 57.5
         },
         "Rebounds": {
-          "players": 227,
-          "mae": 2.21,
-          "within_3": 74.9,
-          "bias": 0.06,
-          "actual_above_projection_pct": 42.7,
-          "actual_below_projection_pct": 55.9
+          "players": 226,
+          "mae": 1.96,
+          "within_3": 83.6,
+          "bias": 0.08,
+          "actual_above_projection_pct": 42.5,
+          "actual_below_projection_pct": 56.6
         },
         "Assists": {
-          "players": 227,
-          "mae": 1.56,
-          "within_3": 88.5,
-          "bias": 0.17,
-          "actual_above_projection_pct": 37.0,
-          "actual_below_projection_pct": 62.6
+          "players": 226,
+          "mae": 1.46,
+          "within_3": 89.8,
+          "bias": 0.04,
+          "actual_above_projection_pct": 38.9,
+          "actual_below_projection_pct": 59.3
         },
         "Three-pointers made": {
-          "players": 227,
-          "mae": 1.01,
-          "within_3": 95.6,
+          "players": 226,
+          "mae": 0.87,
+          "within_3": 97.8,
           "bias": -0.07,
-          "actual_above_projection_pct": 35.2,
-          "actual_below_projection_pct": 63.4
+          "actual_above_projection_pct": 38.1,
+          "actual_below_projection_pct": 59.7
         }
       },
       "prop_picks": {
@@ -53,41 +53,41 @@
       }
     },
     "7d": {
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-20",
-      "settled_player_market_rows": 4024,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-21",
+      "settled_player_market_rows": 4928,
       "markets": {
         "Points": {
-          "players": 1006,
-          "mae": 5.12,
-          "within_3": 34.0,
-          "bias": 0.53,
-          "actual_above_projection_pct": 40.1,
-          "actual_below_projection_pct": 59.7
+          "players": 1232,
+          "mae": 5.06,
+          "within_3": 35.1,
+          "bias": 0.51,
+          "actual_above_projection_pct": 40.3,
+          "actual_below_projection_pct": 59.3
         },
         "Rebounds": {
-          "players": 1006,
-          "mae": 2.12,
-          "within_3": 76.2,
-          "bias": 0.27,
-          "actual_above_projection_pct": 39.7,
-          "actual_below_projection_pct": 58.5
+          "players": 1232,
+          "mae": 2.09,
+          "within_3": 77.6,
+          "bias": 0.24,
+          "actual_above_projection_pct": 40.2,
+          "actual_below_projection_pct": 58.2
         },
         "Assists": {
-          "players": 1006,
-          "mae": 1.52,
-          "within_3": 90.1,
-          "bias": 0.11,
+          "players": 1232,
+          "mae": 1.51,
+          "within_3": 90.0,
+          "bias": 0.1,
           "actual_above_projection_pct": 38.7,
           "actual_below_projection_pct": 59.6
         },
         "Three-pointers made": {
-          "players": 1006,
-          "mae": 0.9,
-          "within_3": 97.1,
+          "players": 1232,
+          "mae": 0.89,
+          "within_3": 97.2,
           "bias": -0.04,
-          "actual_above_projection_pct": 36.6,
-          "actual_below_projection_pct": 61.7
+          "actual_above_projection_pct": 36.9,
+          "actual_below_projection_pct": 61.4
         }
       },
       "prop_picks": {
@@ -102,41 +102,41 @@
       }
     },
     "30d": {
-      "start_date": "2026-11-21",
-      "end_date": "2026-12-20",
-      "settled_player_market_rows": 15096,
+      "start_date": "2026-11-22",
+      "end_date": "2026-12-21",
+      "settled_player_market_rows": 15460,
       "markets": {
         "Points": {
-          "players": 3774,
-          "mae": 5.22,
+          "players": 3865,
+          "mae": 5.19,
           "within_3": 34.7,
-          "bias": 0.54,
-          "actual_above_projection_pct": 39.7,
-          "actual_below_projection_pct": 59.8
+          "bias": 0.52,
+          "actual_above_projection_pct": 40.0,
+          "actual_below_projection_pct": 59.5
         },
         "Rebounds": {
-          "players": 3774,
-          "mae": 2.1,
-          "within_3": 76.4,
-          "bias": 0.16,
-          "actual_above_projection_pct": 40.9,
-          "actual_below_projection_pct": 57.4
+          "players": 3865,
+          "mae": 2.09,
+          "within_3": 77.0,
+          "bias": 0.17,
+          "actual_above_projection_pct": 40.6,
+          "actual_below_projection_pct": 57.7
         },
         "Assists": {
-          "players": 3774,
+          "players": 3865,
           "mae": 1.5,
           "within_3": 89.3,
-          "bias": 0.11,
-          "actual_above_projection_pct": 38.4,
-          "actual_below_projection_pct": 59.9
+          "bias": 0.1,
+          "actual_above_projection_pct": 38.6,
+          "actual_below_projection_pct": 59.8
         },
         "Three-pointers made": {
-          "players": 3774,
-          "mae": 0.97,
+          "players": 3865,
+          "mae": 0.96,
           "within_3": 97.9,
-          "bias": 0.41,
-          "actual_above_projection_pct": 20.2,
-          "actual_below_projection_pct": 78.6
+          "bias": 0.36,
+          "actual_above_projection_pct": 22.0,
+          "actual_below_projection_pct": 76.8
         }
       },
       "prop_picks": {
