@@ -1,266 +1,182 @@
 game_date,game,game_time_utc,player,team,opponent,home,player_status,points_projection,rebounds_projection,assists_projection,threes_projection,minutes_baseline,pts_last5,pts_last10,pts_trend,reb_last5,reb_last10,reb_trend,ast_last5,ast_last10,ast_trend
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Brandon Miller,CHA,SA,1,active,17.3,4.0,2.4,2.5,31.6,17.6,18.9,-1.3,3.8,4.5,-0.7,2.4,2.8,-0.4
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Coby White,CHA,SA,1,active,13.4,2.7,3.1,1.6,18.2,14.8,15.7,-0.9,2.2,3.5,-1.3,2.8,2.7,0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Dennis Schroder,CHA,SA,1,active,8.0,2.1,4.1,0.8,20.5,10.8,7.6,3.2,2.6,2.5,0.1,5.2,4.3,0.9
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Grant Williams,CHA,SA,1,active,6.1,3.5,1.1,1.2,21.3,7.8,5.8,2.0,3.8,3.8,0.0,1.0,0.8,0.2
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Grayson Allen,CHA,SA,1,active,10.3,2.8,2.4,2.0,23.7,11.2,12.9,-1.7,3.2,2.9,0.3,1.8,3.1,-1.3
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Kon Knueppel,CHA,SA,1,active,14.2,5.0,3.3,2.4,31.6,14.8,14.6,0.2,4.0,5.7,-1.7,3.0,3.0,0.0
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Liam McNeeley,CHA,SA,1,active,3.4,1.9,0.6,0.5,11.8,5.2,3.6,1.6,3.2,2.7,0.5,0.2,0.6,-0.4
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Moussa Diabate,CHA,SA,1,active,6.2,6.8,1.6,0.1,26.5,6.4,7.6,-1.2,8.4,8.9,-0.5,2.6,2.3,0.3
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Naz Reid,CHA,SA,1,active,11.5,4.9,1.5,1.5,26.2,13.2,11.6,1.6,5.4,5.8,-0.4,1.2,1.3,-0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,PJ Hall,CHA,SA,1,active,3.8,4.0,0.5,0.1,13.4,5.0,6.4,-1.4,5.8,5.7,0.1,0.6,0.7,-0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Royce O'Neale,CHA,SA,1,active,6.9,3.8,1.8,1.7,21.7,7.4,8.4,-1.0,3.8,3.5,0.3,1.4,1.8,-0.4
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Ryan Kalkbrenner,CHA,SA,1,active,4.7,4.3,0.8,0.1,20.3,5.0,4.9,0.1,5.4,4.1,1.3,0.8,0.8,0.0
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Sion James,CHA,SA,1,active,5.0,3.1,1.6,1.0,20.6,5.8,5.0,0.8,4.8,3.7,1.1,2.0,2.1,-0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Tidjane Salaun,CHA,SA,1,active,4.0,2.9,0.6,0.7,14.6,4.8,6.1,-1.3,2.8,4.3,-1.5,0.2,0.5,-0.3
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Carter Bryant,SA,CHA,0,active,4.0,2.2,0.8,0.7,15.3,7.2,5.1,2.1,2.8,2.7,0.1,1.4,1.3,0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,David Jones Garcia,SA,CHA,0,active,2.5,1.1,1.3,0.2,5.9,1.8,3.2,-1.4,0.6,1.2,-0.6,1.2,1.8,-0.6
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,De'Aaron Fox,SA,CHA,0,active,18.5,3.8,5.3,1.5,31.5,18.4,15.0,3.4,3.6,3.2,0.4,6.0,5.9,0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Devin Vassell,SA,CHA,0,active,13.0,3.8,2.3,1.8,31.1,12.0,11.5,0.5,5.8,5.1,0.7,2.2,2.7,-0.5
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Dylan Harper,SA,CHA,0,active,9.6,3.1,3.5,0.8,26.1,14.8,14.5,0.3,3.6,3.6,0.0,4.4,4.4,0.0
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Harrison Barnes,SA,CHA,0,active,7.9,2.1,1.3,1.3,21.7,7.4,8.0,-0.6,1.2,1.9,-0.7,1.2,1.3,-0.1
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Jordan McLaughlin,SA,CHA,0,active,2.5,1.0,1.3,0.4,7.5,2.2,2.3,-0.1,1.0,0.9,0.1,0.4,1.3,-0.9
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Julian Champagnie,SA,CHA,0,active,9.1,4.6,1.5,1.7,27.9,10.8,10.9,-0.1,6.6,6.1,0.5,2.4,1.9,0.5
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Keldon Johnson,SA,CHA,0,active,15.0,4.6,1.6,1.5,24.2,14.6,15.1,-0.5,6.2,4.9,1.3,1.0,1.6,-0.6
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Luke Kornet,SA,CHA,0,active,4.9,3.9,1.5,0.1,21.1,7.6,5.9,1.7,4.8,5.5,-0.7,2.8,2.1,0.7
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Stephon Castle,SA,CHA,0,active,15.8,4.8,6.7,1.1,34.1,19.0,17.7,1.3,6.8,6.2,0.6,9.6,9.3,0.3
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Tobias Harris,SA,CHA,0,active,12.2,5.0,2.4,1.1,22.5,10.2,13.0,-2.8,4.0,4.9,-0.9,2.4,3.6,-1.2
-2026-12-31,San Antonio Spurs at Charlotte Hornets,2026-12-31T18:00Z,Victor Wembanyama,SA,CHA,0,active,23.2,11.9,3.5,1.5,28.8,31.2,27.3,3.9,14.4,13.0,1.4,4.2,3.8,0.4
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Craig Porter Jr.,CLE,LAC,1,active,4.0,2.7,1.9,0.5,19.1,4.8,3.9,0.9,4.0,3.6,0.4,2.8,2.3,0.5
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Donovan Mitchell,CLE,LAC,1,active,23.9,4.2,5.1,2.3,31.3,22.6,25.5,-2.9,4.2,4.5,-0.3,5.2,5.0,0.2
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Evan Mobley,CLE,LAC,1,active,17.5,8.4,2.8,0.5,28.7,19.6,19.2,0.4,11.2,10.2,1.0,3.8,3.8,0.0
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,James Harden,CLE,LAC,1,active,20.2,5.0,8.1,2.3,34.0,19.6,21.5,-1.9,3.4,4.7,-1.3,6.6,8.0,-1.4
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Jarrett Allen,CLE,LAC,1,active,14.6,8.6,1.3,0.1,21.0,14.6,17.5,-2.9,7.8,8.8,-1.0,0.6,1.2,-0.6
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Jaylon Tyson,CLE,LAC,1,active,8.2,3.3,1.8,1.3,19.5,9.4,11.2,-1.8,3.8,3.4,0.4,2.4,2.2,0.2
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Nae'Qwan Tomlin,CLE,LAC,1,active,4.0,2.5,0.7,0.5,16.9,6.0,3.6,2.4,4.8,2.9,1.9,0.8,0.5,0.3
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Norchad Omier,CLE,LAC,1,active,2.6,1.4,0.5,0.1,4.1,3.0,3.0,0.0,1.2,1.2,0.0,0.4,0.4,0.0
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Peyton Watson,CLE,LAC,1,active,10.9,3.5,2.1,1.1,23.7,12.4,16.1,-3.7,5.2,4.3,0.9,3.4,3.1,0.3
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Sam Merrill,CLE,LAC,1,active,9.2,2.6,2.0,2.1,27.7,12.2,13.8,-1.6,2.6,3.8,-1.2,3.6,2.8,0.8
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Thomas Bryant,CLE,LAC,1,active,5.6,3.6,0.6,0.6,17.3,6.8,7.4,-0.6,5.0,4.5,0.5,0.0,0.2,-0.2
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Tyrese Proctor,CLE,LAC,1,active,4.8,1.4,1.2,0.7,12.3,8.6,5.9,2.7,1.6,1.2,0.4,2.2,1.3,0.9
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Aaron Gordon,LAC,CLE,0,active,14.5,5.0,2.3,1.1,31.3,15.4,14.4,1.0,6.0,5.2,0.8,2.8,2.6,0.2
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Bradley Beal,LAC,CLE,0,active,11.0,2.2,2.8,1.4,20.2,7.4,10.7,-3.3,1.0,1.8,-0.8,1.4,2.8,-1.4
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Brandon Ingram,LAC,CLE,0,active,19.9,4.9,4.0,1.2,32.0,21.8,18.7,3.1,5.4,4.9,0.5,5.0,3.4,1.6
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Brook Lopez,LAC,CLE,0,active,11.2,4.9,1.5,1.5,26.9,12.2,13.6,-1.4,6.2,6.2,0.0,2.0,2.0,0.0
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Cam Christie,LAC,CLE,0,active,2.3,1.1,0.5,0.2,4.6,0.8,2.1,-1.3,0.8,1.2,-0.4,0.2,0.5,-0.3
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Darius Garland,LAC,CLE,0,active,18.3,2.5,5.7,2.2,31.8,17.2,21.1,-3.9,2.8,2.5,0.3,4.8,6.3,-1.5
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Gradey Dick,LAC,CLE,0,active,4.4,1.2,0.6,0.6,5.0,3.6,4.2,-0.6,1.0,1.1,-0.1,0.2,0.8,-0.6
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Isaiah Jackson,LAC,CLE,0,active,6.0,3.8,1.0,0.1,18.6,10.2,8.9,1.3,5.6,5.3,0.3,1.6,1.7,-0.1
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Jalen Pickett,LAC,CLE,0,active,3.3,1.0,1.1,0.6,7.9,3.6,3.7,-0.1,0.8,0.9,-0.1,1.0,1.0,0.0
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Jordan Miller,LAC,CLE,0,active,7.1,1.8,1.8,0.7,25.3,12.0,10.6,1.4,2.4,2.6,-0.2,2.6,2.6,0.0
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Kobe Sanders,LAC,CLE,0,active,5.9,1.7,1.2,1.0,18.4,11.0,9.0,2.0,1.6,1.1,0.5,1.2,1.3,-0.1
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Max Strus,LAC,CLE,0,active,9.2,3.7,2.1,2.1,25.1,9.8,10.0,-0.2,4.2,5.2,-1.0,2.0,2.1,-0.1
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Yanic Konan Niederhauser,LAC,CLE,0,active,4.5,3.6,0.7,0.1,19.0,8.2,6.5,1.7,6.0,4.7,1.3,0.2,0.4,-0.2
-2026-12-31,LA Clippers at Cleveland Cavaliers,2026-12-31T20:00Z,Zeke Nnaji,LAC,CLE,0,active,2.6,1.7,0.5,0.4,7.6,1.4,1.8,-0.4,2.0,2.1,-0.1,0.6,0.5,0.1
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Aaron Wiggins,ATL,MIL,1,active,6.6,1.7,0.9,1.0,13.7,6.4,7.8,-1.4,1.2,2.0,-0.8,1.0,0.9,0.1
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Asa Newell,ATL,MIL,1,active,3.0,1.5,0.5,0.5,4.5,2.2,4.0,-1.8,1.0,2.2,-1.2,0.8,0.6,0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,CJ McCollum,ATL,MIL,1,active,18.6,3.4,4.1,2.2,31.0,15.4,18.5,-3.1,2.2,2.8,-0.6,5.2,5.2,0.0
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Corey Kispert,ATL,MIL,1,active,5.2,1.3,0.9,1.0,10.6,5.6,6.4,-0.8,0.6,1.6,-1.0,0.4,1.1,-0.7
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Dorian Finney-Smith,ATL,MIL,1,active,3.6,2.0,1.1,0.9,9.1,2.2,3.5,-1.3,1.6,2.4,-0.8,0.8,1.7,-0.9
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Dyson Daniels,ATL,MIL,1,active,9.0,5.6,3.6,0.8,33.6,13.4,13.2,0.2,8.2,7.5,0.7,4.8,4.4,0.4
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Jalen Johnson,ATL,MIL,1,active,17.0,8.1,4.7,1.3,34.1,17.8,20.2,-2.4,11.8,9.4,2.4,5.8,6.9,-1.1
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Jalen Wilson,ATL,MIL,1,active,7.6,3.0,1.5,1.1,25.0,10.8,10.9,-0.1,3.8,3.9,-0.1,3.0,2.0,1.0
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Jock Landale,ATL,MIL,1,active,7.1,3.4,1.5,0.8,24.2,9.6,7.5,2.1,5.8,4.2,1.6,2.4,2.1,0.3
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Luguentz Dort,ATL,MIL,1,active,7.7,2.9,1.2,1.5,21.0,9.2,7.9,1.3,2.0,2.4,-0.4,1.2,1.1,0.1
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Mouhamed Gueye,ATL,MIL,1,active,3.6,2.9,0.8,0.6,12.6,2.0,4.2,-2.2,3.2,3.8,-0.6,1.0,1.2,-0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Nickeil Alexander-Walker,ATL,MIL,1,active,16.7,3.0,3.3,2.2,36.0,26.2,24.2,2.0,3.6,3.5,0.1,3.0,3.8,-0.8
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Onyeka Okongwu,ATL,MIL,1,active,11.4,6.3,2.1,1.1,32.4,16.2,12.8,3.4,7.4,6.5,0.9,2.4,2.6,-0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,RayJ Dennis,ATL,MIL,1,active,2.2,1.0,0.9,0.4,3.4,0.0,1.5,-1.5,0.8,0.8,0.0,1.0,0.7,0.3
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,AJ Green,MIL,ATL,0,active,8.4,2.9,2.0,2.4,33.3,17.8,14.8,3.0,3.4,4.1,-0.7,2.6,2.8,-0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Caris LeVert,MIL,ATL,0,active,7.6,2.4,2.6,0.9,17.4,7.8,7.4,0.4,2.0,2.6,-0.6,2.4,2.9,-0.5
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Cormac Ryan,MIL,ATL,0,active,10.3,2.0,1.5,1.7,30.6,18.0,13.5,4.5,3.0,1.8,1.2,2.0,1.5,0.5
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Jaime Jaquez Jr.,MIL,ATL,0,active,11.4,3.9,3.3,1.1,29.6,19.0,16.8,2.2,5.0,4.5,0.5,4.2,4.2,0.0
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Jericho Sims,MIL,ATL,0,active,6.2,5.7,2.6,0.1,29.4,9.8,9.1,0.7,7.4,8.7,-1.3,5.6,3.8,1.8
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Kam Jones,MIL,ATL,0,active,4.6,1.7,3.1,0.7,21.4,4.4,3.9,0.5,3.0,2.1,0.9,5.6,4.7,0.9
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Kasparas Jakucionis,MIL,ATL,0,active,4.8,1.9,2.1,1.1,18.0,7.0,6.6,0.4,1.8,2.2,-0.4,3.4,3.1,0.3
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Kel'el Ware,MIL,ATL,0,active,8.4,6.6,1.2,0.9,19.6,11.2,10.0,1.2,8.2,7.6,0.6,1.6,1.8,-0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Kyle Kuzma,MIL,ATL,0,active,13.6,4.9,2.8,1.5,22.5,13.8,12.9,0.9,4.8,3.7,1.1,2.8,2.9,-0.1
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Myles Turner,MIL,ATL,0,active,11.6,5.4,1.1,1.4,23.0,11.0,9.3,1.7,5.2,4.6,0.6,0.6,0.9,-0.3
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Ousmane Dieng,MIL,ATL,0,active,9.9,4.1,3.2,1.3,29.9,13.0,14.7,-1.7,6.0,5.9,0.1,5.2,5.4,-0.2
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Pete Nance,MIL,ATL,0,active,6.9,3.3,1.7,1.2,27.6,12.2,9.3,2.9,5.0,4.8,0.2,2.8,2.5,0.3
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Ryan Rollins,MIL,ATL,0,active,15.1,3.3,4.1,1.9,30.2,21.8,21.1,0.7,4.0,4.1,-0.1,5.4,5.8,-0.4
-2026-12-31,Milwaukee Bucks at Atlanta Hawks,2026-12-31T20:00Z,Tyler Herro,MIL,ATL,0,active,19.0,4.5,3.9,2.4,35.2,21.6,20.1,1.5,3.8,4.3,-0.5,4.8,4.4,0.4
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Aaron Nesmith,IND,ORL,1,active,11.4,2.9,1.1,1.7,28.4,13.4,15.6,-2.2,2.2,2.3,-0.1,0.8,1.3,-0.5
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Andrew Nembhard,IND,ORL,1,active,11.5,2.4,7.1,1.2,31.9,14.6,15.2,-0.6,3.2,2.7,0.5,11.4,8.8,2.6
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Ben Sheppard,IND,ORL,1,active,5.7,2.0,1.1,1.0,19.7,7.6,7.9,-0.3,2.4,2.6,-0.2,1.6,1.3,0.3
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Blake Wesley,IND,ORL,1,active,3.0,1.1,1.2,0.3,5.3,3.4,3.2,0.2,1.2,1.0,0.2,0.2,1.1,-0.9
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Ivica Zubac,IND,ORL,1,active,10.8,8.8,1.4,0.1,25.4,9.6,11.3,-1.7,7.4,10.0,-2.6,1.6,1.5,0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jalen Slawson,IND,ORL,1,active,6.3,3.3,1.7,0.8,26.8,11.0,8.3,2.7,5.6,4.4,1.2,3.0,2.4,0.6
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jarace Walker,IND,ORL,1,active,9.0,4.4,2.9,1.4,24.8,13.0,14.4,-1.4,5.4,6.0,-0.6,4.0,4.0,0.0
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jay Huff,IND,ORL,1,active,7.4,3.6,1.6,1.2,23.1,10.4,10.3,0.1,6.0,5.3,0.7,2.8,2.2,0.6
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Johnny Furphy,IND,ORL,1,active,4.3,3.8,1.5,0.8,21.5,4.0,4.8,-0.8,5.6,5.9,-0.3,2.6,2.0,0.6
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Kelly Oubre Jr.,IND,ORL,1,active,13.1,4.9,1.1,1.5,28.3,12.0,12.8,-0.8,5.6,6.2,-0.6,0.8,1.0,-0.2
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Kobe Brown,IND,ORL,1,active,6.8,3.0,2.1,0.9,27.7,9.8,9.5,0.3,6.4,4.2,2.2,3.8,3.0,0.8
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Larry Nance Jr.,IND,ORL,1,active,4.0,2.6,0.9,0.5,15.0,5.2,3.5,1.7,2.4,2.5,-0.1,0.8,0.7,0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Obi Toppin,IND,ORL,1,active,9.7,3.5,1.9,1.1,20.6,15.8,14.0,1.8,6.2,4.9,1.3,2.4,2.8,-0.4
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Pascal Siakam,IND,ORL,1,active,22.0,6.5,3.8,1.2,29.6,24.6,24.4,0.2,7.0,6.1,0.9,3.2,3.3,-0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Quenton Jackson,IND,ORL,1,active,7.2,2.6,2.7,0.8,26.2,13.6,9.9,3.7,3.8,3.1,0.7,5.2,3.9,1.3
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,T.J. McConnell,IND,ORL,1,active,6.6,1.9,4.6,0.2,16.7,8.6,8.8,-0.2,2.4,2.5,-0.1,6.0,6.4,-0.4
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Tyrese Haliburton,IND,ORL,1,active,17.0,3.4,8.8,2.3,32.1,17.6,19.1,-1.5,2.6,3.1,-0.5,10.4,10.2,0.2
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Alex Morales,ORL,IND,0,active,2.6,1.2,1.0,0.1,5.9,2.7,2.7,0.0,1.0,1.0,0.0,1.3,1.3,0.0
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Anthony Black,ORL,IND,0,active,7.3,2.3,2.0,1.0,15.0,7.4,9.4,-2.0,2.6,2.7,-0.1,1.8,2.3,-0.5
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Colin Castleton,ORL,IND,0,active,3.7,3.1,0.7,0.2,13.8,5.6,4.7,0.9,3.2,5.1,-1.9,0.2,1.2,-1.0
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Desmond Bane,ORL,IND,0,active,18.9,4.3,4.0,1.8,29.2,19.8,19.1,0.7,4.2,3.9,0.3,4.0,3.8,0.2
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Franz Wagner,ORL,IND,0,active,15.4,3.2,2.9,1.2,20.1,16.6,14.1,2.5,2.4,3.0,-0.6,2.2,2.5,-0.3
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Goga Bitadze,ORL,IND,0,active,5.6,4.2,1.2,0.1,18.0,9.2,6.9,2.3,8.4,5.7,2.7,2.0,1.5,0.5
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jalen Suggs,ORL,IND,0,active,10.9,3.1,4.5,1.6,28.6,13.0,12.7,0.3,3.0,3.9,-0.9,7.4,6.8,0.6
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jamal Cain,ORL,IND,0,active,6.4,2.8,1.0,0.8,20.1,9.4,10.4,-1.0,4.2,3.7,0.5,2.0,1.6,0.4
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jase Richardson,ORL,IND,0,active,2.7,1.1,0.8,0.4,7.4,1.4,2.9,-1.5,1.4,1.0,0.4,0.8,0.9,-0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jevon Carter,ORL,IND,0,active,5.3,1.4,1.6,1.1,19.1,6.8,6.6,0.2,2.2,1.6,0.6,2.4,2.2,0.2
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Jonathan Isaac,ORL,IND,0,active,2.9,2.5,0.5,0.2,11.6,2.2,1.5,0.7,2.4,2.3,0.1,0.8,0.7,0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Kevin Porter Jr.,ORL,IND,0,active,13.9,4.0,4.8,0.9,29.3,10.6,16.3,-5.7,6.0,5.2,0.8,5.6,6.4,-0.8
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Nikola Vucevic,ORL,IND,0,active,8.9,5.5,2.0,1.2,15.4,4.6,8.2,-3.6,4.0,6.0,-2.0,1.2,2.0,-0.8
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Noah Penda,ORL,IND,0,active,2.4,1.5,0.8,0.4,5.9,0.6,1.3,-0.7,1.2,1.4,-0.2,1.0,1.1,-0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Paolo Banchero,ORL,IND,0,active,21.0,7.2,4.8,1.2,32.4,19.6,20.3,-0.7,9.0,8.2,0.8,5.4,5.3,0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Tristan da Silva,ORL,IND,0,active,7.8,3.0,1.7,1.2,23.9,9.4,11.3,-1.9,3.4,3.3,0.1,2.4,2.3,0.1
-2026-12-31,Orlando Magic at Indiana Pacers,2026-12-31T20:00Z,Wendell Carter Jr.,ORL,IND,0,active,11.1,6.3,1.5,0.8,26.0,13.6,12.6,1.0,5.4,6.5,-1.1,1.6,1.1,0.5
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Cam Whitmore,DEN,MIN,0,active,7.8,3.0,0.7,1.0,15.5,9.8,11.0,-1.2,4.0,3.5,0.5,0.6,0.8,-0.2
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Cameron Johnson,DEN,MIN,0,active,12.5,3.9,2.1,2.0,31.2,14.2,14.2,0.0,5.4,4.4,1.0,3.4,3.0,0.4
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Christian Braun,DEN,MIN,0,active,9.9,3.9,1.7,1.0,32.6,13.2,14.2,-1.0,5.0,4.8,0.2,1.8,2.3,-0.5
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,DaRon Holmes II,DEN,MIN,0,active,2.4,1.1,0.4,0.5,1.9,2.0,3.5,-1.5,1.0,1.0,0.0,0.0,0.1,-0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Derrick Jones Jr.,DEN,MIN,0,active,6.8,3.1,1.0,0.8,25.0,8.4,6.9,1.5,4.8,4.6,0.2,1.2,1.2,0.0
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Jamal Murray,DEN,MIN,0,active,21.4,3.9,6.3,2.7,38.9,24.6,26.9,-2.3,4.4,4.4,0.0,8.6,7.8,0.8
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Julian Strawther,DEN,MIN,0,active,5.1,1.5,0.9,0.9,17.1,9.8,7.1,2.7,1.4,1.7,-0.3,1.2,1.1,0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Kris Dunn,DEN,MIN,0,active,5.2,2.9,2.9,0.8,25.4,5.2,4.8,0.4,4.0,3.3,0.7,3.6,3.3,0.3
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Marvin Bagley III,DEN,MIN,0,active,9.0,5.4,1.2,0.7,23.6,16.6,12.6,4.0,6.6,6.1,0.5,1.8,1.4,0.4
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Nikola Jokic,DEN,MIN,0,active,24.1,12.0,9.7,1.3,37.4,25.8,25.2,0.6,14.0,14.5,-0.5,11.2,12.7,-1.5
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Rui Hachimura,DEN,MIN,0,active,10.2,3.3,1.0,1.0,28.5,13.0,11.0,2.0,3.4,2.9,0.5,1.4,0.7,0.7
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Ryan Nembhard,DEN,MIN,0,active,6.5,2.5,4.5,0.9,26.2,9.0,7.4,1.6,3.8,3.1,0.7,6.0,5.5,0.5
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Spencer Jones,DEN,MIN,0,active,3.7,2.6,0.7,0.5,16.8,2.6,5.0,-2.4,3.6,3.8,-0.2,0.8,0.8,0.0
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Tyus Jones,DEN,MIN,0,active,3.6,0.9,1.2,0.6,6.3,1.8,1.9,-0.1,1.2,0.9,0.3,0.8,0.9,-0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Anthony Edwards,MIN,DEN,1,active,23.9,4.7,4.3,2.5,31.5,24.4,25.4,-1.0,4.0,3.8,0.2,4.4,3.9,0.5
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Ayo Dosunmu,MIN,DEN,1,active,12.1,5.0,3.7,1.3,33.8,18.4,18.6,-0.2,6.8,7.0,-0.2,4.4,4.4,0.0
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Bones Hyland,MIN,DEN,1,active,10.2,2.5,2.6,1.9,24.2,15.2,14.8,0.4,4.4,2.9,1.5,4.2,3.4,0.8
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Cody Williams,MIN,DEN,1,active,10.8,3.1,3.0,0.8,35.8,15.4,16.6,-1.2,4.8,3.6,1.2,5.6,4.5,1.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Donte DiVincenzo,MIN,DEN,1,active,10.7,3.0,2.3,2.5,27.2,11.6,12.5,-0.9,2.2,2.3,-0.1,2.4,2.1,0.3
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Jaden McDaniels,MIN,DEN,1,active,11.7,3.8,2.0,1.1,30.9,19.0,14.5,4.5,3.6,3.1,0.5,2.2,2.1,0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Jaylen Clark,MIN,DEN,1,active,4.0,1.3,0.7,0.6,15.4,5.4,5.6,-0.2,1.2,1.6,-0.4,1.4,1.0,0.4
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Joan Beringer,MIN,DEN,1,active,3.6,2.7,0.5,0.1,11.7,7.0,4.1,2.9,3.0,2.2,0.8,0.4,0.3,0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Johni Broome,MIN,DEN,1,active,2.3,1.2,0.4,0.1,3.1,0.0,1.0,-1.0,1.2,1.5,-0.3,0.2,0.4,-0.2
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Jonathan Kuminga,MIN,DEN,1,active,10.4,3.6,1.6,0.9,22.8,12.6,10.8,1.8,3.8,4.0,-0.2,1.6,1.9,-0.3
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,LaMelo Ball,MIN,DEN,1,active,20.7,4.8,7.0,3.5,31.0,26.2,22.6,3.6,4.2,4.6,-0.4,8.4,7.6,0.8
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Rocco Zikarsky,MIN,DEN,1,active,2.2,1.5,0.4,0.1,3.8,1.5,1.5,0.0,1.2,1.2,0.0,0.0,0.0,0.0
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Rudy Gobert,MIN,DEN,1,active,11.7,10.6,1.1,0.1,29.1,10.2,12.2,-2.0,11.0,12.9,-1.9,1.0,0.9,0.1
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Terrence Shannon Jr.,MIN,DEN,1,active,5.4,1.3,1.0,0.7,15.1,11.6,8.0,3.6,0.6,1.2,-0.6,1.4,1.2,0.2
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Trey Lyles,MIN,DEN,1,active,6.7,3.8,1.1,0.9,33.1,10.4,6.3,4.1,6.6,4.9,1.7,1.6,1.0,0.6
-2026-12-31,Denver Nuggets at Minnesota Timberwolves,2026-12-31T21:00Z,Zyon Pullin,MIN,DEN,1,active,1.9,0.9,0.5,0.1,2.3,0.8,0.6,0.2,0.0,0.0,0.0,0.8,0.6,0.2
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Ben Saraf,BKN,SAC,0,active,8.6,2.8,3.1,0.8,29.3,12.4,12.6,-0.2,3.4,3.8,-0.4,3.6,4.0,-0.4
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Chaney Johnson,BKN,SAC,0,active,5.8,3.5,1.8,0.5,17.4,8.0,7.6,0.4,4.0,3.5,0.5,1.6,2.5,-0.9
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Danny Wolf,BKN,SAC,0,active,7.9,5.0,2.1,1.1,24.9,9.0,9.1,-0.1,6.6,6.1,0.5,2.4,2.7,-0.3
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Day'Ron Sharpe,BKN,SAC,0,active,6.3,5.3,1.8,0.2,19.6,7.8,8.7,-0.9,6.6,6.4,0.2,3.0,2.7,0.3
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Drake Powell,BKN,SAC,0,active,7.0,2.0,1.4,1.1,29.2,8.4,8.5,-0.1,3.0,2.5,0.5,1.6,1.6,0.0
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Egor Demin,BKN,SAC,0,active,8.6,3.1,2.8,1.9,27.1,7.0,9.2,-2.2,4.2,3.4,0.8,3.8,3.1,0.7
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Grant Nelson,BKN,SAC,0,active,3.8,1.9,1.4,0.1,10.7,5.7,5.7,0.0,2.0,2.0,0.0,1.7,1.7,0.0
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Jordan Poole,BKN,SAC,0,active,11.9,2.0,2.8,2.2,19.2,11.0,10.7,0.3,1.0,2.3,-1.3,3.0,3.0,0.0
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Josh Minott,BKN,SAC,0,active,8.5,2.4,0.9,1.4,24.7,13.0,14.3,-1.3,3.6,3.2,0.4,0.8,0.9,-0.1
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Julius Randle,BKN,SAC,0,active,20.5,6.6,4.6,1.3,32.9,21.8,21.4,0.4,6.4,6.0,0.4,4.2,4.5,-0.3
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Keon Ellis,BKN,SAC,0,active,6.6,2.0,1.3,1.3,24.8,9.6,9.7,-0.1,2.8,2.3,0.5,2.2,1.6,0.6
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Moritz Wagner,BKN,SAC,0,active,5.0,2.2,0.6,0.5,6.2,3.0,4.3,-1.3,1.8,2.3,-0.5,0.6,0.5,0.1
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Noah Clowney,BKN,SAC,0,active,7.4,3.4,0.9,1.4,17.8,6.4,9.4,-3.0,3.8,4.1,-0.3,0.8,1.5,-0.7
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Nolan Traore,BKN,SAC,0,active,8.6,2.0,3.8,1.1,23.7,13.6,11.8,1.8,2.6,2.4,0.2,4.6,5.2,-0.6
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Trey Murphy III,BKN,SAC,0,active,16.9,4.4,2.7,2.5,37.1,19.0,20.0,-1.0,6.4,5.9,0.5,2.2,3.6,-1.4
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Ben Simmons,SAC,BKN,1,active,2.8,3.5,2.2,0.1,14.3,1.2,1.6,-0.4,3.0,3.7,-0.7,2.8,2.3,0.5
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Daeqwon Plowden,SAC,BKN,1,active,10.7,2.6,1.2,2.0,30.1,14.8,15.5,-0.7,3.4,2.9,0.5,2.0,1.5,0.5
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,De'Andre Hunter,SAC,BKN,1,active,12.2,3.1,1.3,1.6,20.4,11.6,11.3,0.3,2.4,3.0,-0.6,0.8,1.8,-1.0
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Domantas Sabonis,SAC,BKN,1,active,15.7,10.0,4.9,0.4,26.4,13.4,15.1,-1.7,10.4,9.5,0.9,5.4,4.4,1.0
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Dylan Cardwell,SAC,BKN,1,active,5.0,6.0,1.5,0.1,22.7,7.6,5.8,1.8,7.6,6.7,0.9,1.8,1.9,-0.1
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Gabe Vincent,SAC,BKN,1,active,3.9,1.1,1.5,0.9,12.1,4.0,4.0,0.0,1.2,1.3,-0.1,2.0,1.8,0.2
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Jonathan Mogbo,SAC,BKN,1,active,2.4,1.8,0.9,0.1,5.8,1.2,2.4,-1.2,1.4,2.0,-0.6,0.4,1.0,-0.6
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Keegan Murray,SAC,BKN,1,active,12.7,5.0,1.7,1.6,31.9,15.2,13.7,1.5,5.4,4.6,0.8,2.2,1.9,0.3
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Leaky Black,SAC,BKN,1,active,5.8,3.3,1.2,1.0,28.4,6.6,6.8,-0.2,4.2,5.1,-0.9,0.8,1.7,-0.9
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Malik Monk,SAC,BKN,1,active,11.6,1.9,3.9,1.4,22.6,10.4,12.9,-2.5,1.6,1.8,-0.2,3.8,4.9,-1.1
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Maxime Raynaud,SAC,BKN,1,active,11.6,7.5,1.6,0.4,30.1,17.0,16.4,0.6,9.6,9.0,0.6,2.2,1.8,0.4
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Precious Achiuwa,SAC,BKN,1,active,10.7,7.0,1.4,0.5,28.2,13.2,13.8,-0.6,8.6,8.8,-0.2,2.2,1.6,0.6
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Sean Pedulla,SAC,BKN,1,active,2.5,0.9,0.6,0.5,4.4,1.4,2.2,-0.8,0.4,0.5,-0.1,0.4,0.8,-0.4
-2026-12-31,Brooklyn Nets at Sacramento Kings,2026-12-31T23:00Z,Zach LaVine,SAC,BKN,1,active,19.8,3.0,2.6,2.1,26.3,18.0,18.6,-0.6,2.4,2.1,0.3,1.2,2.1,-0.9
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Adou Thiero,LAL,NO,0,active,2.3,1.3,0.5,0.1,6.3,2.2,1.9,0.3,0.8,0.9,-0.1,0.4,0.4,0.0
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Austin Reaves,LAL,NO,0,active,18.0,3.8,4.3,1.8,36.1,22.6,21.8,0.8,4.0,4.5,-0.5,6.2,5.9,0.3
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Bronny James,LAL,NO,0,active,4.3,1.3,0.9,0.7,16.2,6.4,4.5,1.9,1.0,0.7,0.3,1.4,1.0,0.4
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Chris Manon,LAL,NO,0,active,2.0,1.2,0.4,0.1,5.0,1.0,0.6,0.4,1.0,1.0,0.0,0.4,0.2,0.2
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Collin Sexton,LAL,NO,0,active,16.1,3.1,3.6,1.4,29.9,18.2,19.3,-1.1,5.0,3.6,1.4,3.0,3.1,-0.1
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Jaden Hardy,LAL,NO,0,active,9.1,1.5,1.3,1.9,19.3,11.8,14.4,-2.6,1.4,1.5,-0.1,2.0,1.7,0.3
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Jake LaRavia,LAL,NO,0,active,5.8,3.6,1.5,0.9,29.6,8.0,7.1,0.9,6.0,4.8,1.2,1.8,1.3,0.5
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Jarred Vanderbilt,LAL,NO,0,active,4.2,4.2,1.3,0.4,14.3,5.0,3.8,1.2,4.2,3.8,0.4,2.2,1.5,0.7
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Kevon Looney,LAL,NO,0,active,3.7,5.3,1.4,0.1,12.0,3.8,3.3,0.5,6.8,7.1,-0.3,1.2,1.7,-0.5
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Luka Doncic,LAL,NO,0,active,31.4,8.1,8.0,3.5,37.2,38.2,40.8,-2.6,6.2,7.4,-1.2,7.2,7.5,-0.3
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Matisse Thybulle,LAL,NO,0,active,6.2,2.0,1.1,1.0,25.9,7.6,7.9,-0.3,2.0,2.6,-0.6,1.4,1.1,0.3
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Quentin Grimes,LAL,NO,0,active,9.2,2.6,1.7,1.1,21.4,7.8,10.8,-3.0,2.8,3.5,-0.7,0.6,2.0,-1.4
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Sandro Mamukelashvili,LAL,NO,0,active,8.2,4.6,1.4,1.1,21.9,10.6,13.6,-3.0,5.8,6.1,-0.3,2.2,1.8,0.4
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Walker Kessler,LAL,NO,0,active,8.9,8.4,1.9,0.6,30.4,15.8,11.0,4.8,10.6,10.7,-0.1,3.0,2.7,0.3
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Ziaire Williams,LAL,NO,0,active,8.7,2.5,1.3,1.0,23.5,15.8,12.8,3.0,1.8,2.2,-0.4,1.6,1.5,0.1
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,AJ Johnson,NO,LAL,1,active,4.4,1.1,1.2,0.5,12.0,5.6,3.7,1.9,1.4,1.1,0.3,1.6,1.4,0.2
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Bennedict Mathurin,NO,LAL,1,active,12.1,4.1,1.9,0.7,21.9,8.4,13.0,-4.6,4.2,4.2,0.0,2.6,2.4,0.2
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Bryce McGowens,NO,LAL,1,active,6.6,1.8,1.1,0.8,23.0,9.2,9.6,-0.4,2.8,2.6,0.2,1.4,1.4,0.0
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,DeAndre Jordan,NO,LAL,1,active,3.2,4.1,0.8,0.1,15.2,3.4,3.8,-0.4,4.4,6.4,-2.0,1.8,1.1,0.7
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Derik Queen,NO,LAL,1,active,10.4,6.4,3.2,0.4,29.9,12.8,11.5,1.3,7.8,6.9,0.9,4.2,3.1,1.1
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Herbert Jones,NO,LAL,1,active,8.8,2.7,2.3,1.1,24.4,7.0,8.8,-1.8,2.0,2.4,-0.4,2.4,3.0,-0.6
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Jalen Green,NO,LAL,1,active,18.7,3.8,3.6,2.1,29.1,18.8,20.7,-1.9,3.6,4.4,-0.8,3.0,3.7,-0.7
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Jeremiah Fears,NO,LAL,1,active,16.7,3.5,3.7,1.5,36.0,28.8,20.7,8.1,4.2,3.3,0.9,5.2,4.6,0.6
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Julian Reese,NO,LAL,1,active,10.1,9.7,2.1,0.1,33.1,12.0,12.9,-0.9,11.4,12.2,-0.8,2.2,2.1,0.1
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Karlo Matkovic,NO,LAL,1,active,5.0,3.5,0.7,0.7,17.8,6.6,7.2,-0.6,3.6,4.5,-0.9,0.4,0.5,-0.1
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Michael Porter Jr.,NO,LAL,1,active,19.3,6.2,2.2,2.5,31.3,22.0,21.5,0.5,7.2,7.1,0.1,2.0,2.7,-0.7
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Saddiq Bey,NO,LAL,1,active,15.4,4.8,2.2,1.8,31.0,17.8,19.4,-1.6,3.6,4.4,-0.8,2.0,2.9,-0.9
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Terance Mann,NO,LAL,1,active,6.0,3.1,1.8,0.8,21.8,4.4,5.7,-1.3,3.8,3.7,0.1,1.8,2.0,-0.2
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Trendon Watford,NO,LAL,1,active,5.6,3.2,2.0,0.3,13.5,9.0,8.0,1.0,3.8,3.3,0.5,2.2,2.6,-0.4
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Yves Missi,NO,LAL,1,active,5.3,6.2,1.3,0.1,21.0,5.8,5.6,0.2,5.0,6.6,-1.6,1.0,2.0,-1.0
-2026-12-31,Los Angeles Lakers at New Orleans Pelicans,2027-01-01T01:00Z,Zion Williamson,NO,LAL,1,active,18.7,6.0,3.4,0.1,28.7,17.8,19.2,-1.4,4.8,4.7,0.1,3.0,2.7,0.3
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Andrew Wiggins,MIA,OKC,0,active,13.0,3.7,1.9,1.6,26.9,14.8,13.6,1.2,3.0,3.6,-0.6,2.6,2.1,0.5
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Bam Adebayo,MIA,OKC,0,active,18.7,9.6,4.0,1.5,34.7,18.8,18.1,0.7,10.0,10.7,-0.7,5.6,5.1,0.5
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Bobby Portis,MIA,OKC,0,active,14.5,6.0,1.6,1.6,26.9,18.4,16.5,1.9,7.2,6.0,1.2,2.0,1.7,0.3
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Davion Mitchell,MIA,OKC,0,active,8.4,1.7,4.1,1.2,31.2,13.2,10.8,2.4,2.8,2.6,0.2,7.0,6.2,0.8
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Dru Smith,MIA,OKC,0,active,3.3,1.5,1.7,0.4,7.4,1.8,4.3,-2.5,1.2,2.3,-1.1,1.8,2.3,-0.5
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Giannis Antetokounmpo,MIA,OKC,0,active,25.2,10.4,5.0,0.4,27.8,24.6,23.1,1.5,7.4,9.4,-2.0,4.0,4.6,-0.6
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Keshad Johnson,MIA,OKC,0,active,3.6,1.5,0.5,0.5,9.4,4.8,5.8,-1.0,1.6,1.9,-0.3,0.2,0.3,-0.1
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Klay Thompson,MIA,OKC,0,active,12.2,1.8,1.6,2.5,21.3,10.4,11.0,-0.6,1.6,1.1,0.5,2.2,1.6,0.6
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Myron Gardner,MIA,OKC,0,active,2.5,1.4,0.5,0.4,3.3,1.4,2.7,-1.3,0.8,1.6,-0.8,0.4,0.5,-0.1
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Nick Richards,MIA,OKC,0,active,8.2,6.0,0.8,0.4,22.8,9.2,10.2,-1.0,7.2,8.5,-1.3,0.4,0.6,-0.2
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Nikola Jovic,MIA,OKC,0,active,3.7,1.5,0.9,0.8,9.1,2.6,3.0,-0.4,1.4,1.7,-0.3,0.6,0.6,0.0
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Pelle Larsson,MIA,OKC,0,active,9.3,3.4,2.2,0.9,31.1,14.2,13.6,0.6,5.4,4.6,0.8,3.2,3.2,0.0
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Simone Fontecchio,MIA,OKC,0,active,5.8,1.8,0.9,1.3,9.2,5.8,7.5,-1.7,1.8,2.1,-0.3,1.0,1.3,-0.3
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Tim Hardaway Jr.,MIA,OKC,0,active,10.0,2.2,1.1,2.1,20.9,9.0,11.7,-2.7,2.8,2.6,0.2,1.0,1.0,0.0
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Vladislav Goldin,MIA,OKC,0,active,2.0,1.2,0.4,0.1,2.0,0.0,0.5,-0.5,0.8,0.9,-0.1,0.2,0.4,-0.2
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Ajay Mitchell,OKC,MIA,1,active,8.9,2.4,2.4,0.9,23.1,9.6,11.1,-1.5,2.6,2.9,-0.3,3.8,3.4,0.4
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Alex Caruso,OKC,MIA,1,active,4.5,2.4,1.9,0.8,16.7,5.2,4.5,0.7,2.6,3.0,-0.4,2.0,2.1,-0.1
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Brooks Barnhizer,OKC,MIA,1,active,2.8,1.9,0.5,0.2,10.1,3.2,1.8,1.4,3.2,2.4,0.8,0.6,0.5,0.1
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Cason Wallace,OKC,MIA,1,active,6.3,2.4,1.8,1.0,21.3,8.6,8.6,0.0,2.6,2.8,-0.2,1.6,1.9,-0.3
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Chet Holmgren,OKC,MIA,1,active,13.7,7.6,1.4,1.1,24.7,14.4,14.8,-0.4,7.8,7.7,0.1,0.8,1.0,-0.2
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Isaiah Hartenstein,OKC,MIA,1,active,6.1,7.8,2.6,0.1,19.4,5.8,5.4,0.4,9.6,10.4,-0.8,2.2,3.9,-1.7
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Jalen Williams,OKC,MIA,1,active,15.0,3.8,4.0,0.9,25.3,14.4,15.5,-1.1,4.2,4.0,0.2,5.6,5.3,0.3
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Jared McCain,OKC,MIA,1,active,6.3,1.2,1.0,1.2,14.1,9.0,7.1,1.9,1.2,1.3,-0.1,1.4,1.0,0.4
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Jaylin Williams,OKC,MIA,1,active,4.1,4.0,1.6,0.9,16.5,3.8,5.9,-2.1,5.6,5.9,-0.3,2.6,1.9,0.7
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Kenrich Williams,OKC,MIA,1,active,5.1,3.0,0.9,0.8,13.0,6.4,5.2,1.2,4.0,3.2,0.8,1.0,0.8,0.2
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Micah Peavy,OKC,MIA,1,active,5.0,1.7,1.2,0.6,28.7,6.6,3.7,2.9,3.2,2.0,1.2,2.0,1.1,0.9
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Nikola Topic,OKC,MIA,1,active,3.5,1.4,3.1,0.4,16.6,3.6,3.8,-0.2,1.8,1.7,0.1,4.8,3.3,1.5
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Nique Clifford,OKC,MIA,1,active,8.1,3.8,3.1,1.2,36.3,16.4,13.4,3.0,4.8,5.1,-0.3,4.4,4.2,0.2
-2026-12-31,Miami Heat at Oklahoma City Thunder,2027-01-01T01:00Z,Shai Gilgeous-Alexander,OKC,MIA,1,active,29.1,4.2,5.8,1.2,31.5,30.0,29.0,1.0,4.0,3.5,0.5,5.8,6.0,-0.2
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Andre Drummond,NY,PHX,0,active,5.5,6.4,1.2,0.3,18.7,5.6,4.4,1.2,8.6,6.8,1.8,1.8,1.8,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Dalton Knecht,NY,PHX,0,active,2.9,1.1,0.4,0.5,6.1,2.0,1.5,0.5,1.0,0.8,0.2,0.2,0.2,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Jalen Brunson,NY,PHX,0,active,22.1,2.8,6.6,1.8,35.7,23.2,24.4,-1.2,3.2,2.5,0.7,9.2,8.7,0.5
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,James Wiseman,NY,PHX,0,active,5.8,4.5,0.7,0.1,18.1,7.4,6.1,1.3,5.2,5.6,-0.4,0.6,0.9,-0.3
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Jordan Clarkson,NY,PHX,0,active,7.3,1.9,1.8,0.6,12.2,6.6,7.1,-0.5,2.0,2.2,-0.2,1.8,1.9,-0.1
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Jose Alvarado,NY,PHX,0,active,5.8,1.7,2.8,1.2,17.9,9.8,7.5,2.3,2.8,2.0,0.8,3.2,3.7,-0.5
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Josh Hart,NY,PHX,0,active,11.3,6.5,3.8,1.0,29.1,10.6,14.3,-3.7,5.6,6.2,-0.6,3.6,3.7,-0.1
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Karl-Anthony Towns,NY,PHX,0,active,21.0,10.6,3.4,1.2,31.9,18.8,20.2,-1.4,12.2,12.0,0.2,5.2,3.5,1.7
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Landry Shamet,NY,PHX,0,active,5.9,1.6,1.0,1.3,20.8,5.6,6.5,-0.9,1.8,2.0,-0.2,1.0,1.0,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Mikal Bridges,NY,PHX,0,active,13.7,2.8,2.9,1.6,30.6,14.8,13.8,1.0,2.4,1.8,0.6,2.4,3.2,-0.8
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Miles McBride,NY,PHX,0,active,5.8,1.4,1.6,1.4,14.8,3.8,7.9,-4.1,1.2,2.0,-0.8,1.6,2.5,-0.9
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Mohamed Diawara,NY,PHX,0,active,2.8,1.0,0.7,0.6,6.3,2.6,4.0,-1.4,0.4,1.2,-0.8,0.6,1.1,-0.5
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,OG Anunoby,NY,PHX,0,active,16.3,4.4,1.8,2.0,36.1,19.8,17.2,2.6,7.2,4.8,2.4,1.4,1.7,-0.3
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Pacome Dadiet,NY,PHX,0,active,2.7,1.1,0.4,0.6,4.3,1.8,2.8,-1.0,1.0,1.2,-0.2,0.2,0.2,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Tyler Kolek,NY,PHX,0,active,2.8,1.1,1.9,0.5,6.3,4.0,2.5,1.5,1.2,0.9,0.3,1.8,2.4,-0.6
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Collin Gillespie,PHX,NY,1,active,8.1,2.8,3.1,1.9,25.1,7.8,9.5,-1.7,3.2,3.5,-0.3,2.2,3.8,-1.6
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Dejounte Murray,PHX,NY,1,active,18.0,5.6,6.8,1.6,28.8,13.4,17.8,-4.4,4.6,5.7,-1.1,8.4,6.7,1.7
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Devin Booker,PHX,NY,1,active,25.1,3.7,5.8,1.9,34.1,30.6,26.2,4.4,3.4,3.0,0.4,6.0,6.4,-0.4
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Dillon Brooks,PHX,NY,1,active,15.9,3.1,1.9,1.7,29.8,15.0,17.8,-2.8,3.6,3.8,-0.2,2.0,1.8,0.2
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Drew Timme,PHX,NY,1,active,3.4,1.4,0.7,0.4,9.5,3.4,4.0,-0.6,1.2,1.2,0.0,1.0,0.7,0.3
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Duop Reath,PHX,NY,1,active,3.5,1.9,0.5,0.7,9.9,3.8,1.9,1.9,3.2,1.8,1.4,0.2,0.3,-0.1
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Jamaree Bouyea,PHX,NY,1,active,3.1,1.1,1.1,0.4,7.9,2.4,2.3,0.1,0.8,1.3,-0.5,1.0,1.2,-0.2
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Jordan Goodwin,PHX,NY,1,active,6.7,4.2,1.9,1.2,23.7,8.8,8.9,-0.1,4.2,6.0,-1.8,2.6,2.0,0.6
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Khaman Maluach,PHX,NY,1,active,3.1,3.1,0.4,0.1,8.7,1.8,4.2,-2.4,3.4,4.7,-1.3,0.0,0.0,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Luke Kennard,PHX,NY,1,active,9.1,3.1,3.0,1.3,31.3,13.0,10.5,2.5,5.0,3.7,1.3,6.8,4.2,2.6
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Mark Williams,PHX,NY,1,active,9.0,6.8,0.9,0.1,21.7,11.8,9.3,2.5,7.8,6.9,0.9,0.4,0.4,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Miles Bridges,PHX,NY,1,active,16.0,6.3,2.9,1.5,28.0,18.4,16.2,2.2,7.6,6.4,1.2,3.4,2.9,0.5
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Oso Ighodaro,PHX,NY,1,active,6.0,4.1,1.4,0.1,20.7,6.4,8.2,-1.8,5.8,6.5,-0.7,1.2,2.3,-1.1
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Pat Spencer,PHX,NY,1,active,6.3,2.1,2.7,0.8,23.9,9.4,8.7,0.7,1.8,3.2,-1.4,3.6,4.2,-0.6
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Rasheer Fleming,PHX,NY,1,active,3.8,1.7,0.5,0.9,12.3,4.0,6.0,-2.0,1.4,2.7,-1.3,0.4,0.4,0.0
-2026-12-31,New York Knicks at Phoenix Suns,2027-01-01T02:00Z,Ryan Dunn,PHX,NY,1,active,3.8,3.1,0.8,0.7,15.5,1.4,5.2,-3.8,3.2,4.7,-1.5,1.0,1.4,-0.4
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Carter Bryant,SA,WSH,0,active,4.0,2.2,0.8,0.7,15.3,7.2,5.1,2.1,2.8,2.7,0.1,1.4,1.3,0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,David Jones Garcia,SA,WSH,0,active,2.5,1.1,1.3,0.2,5.9,1.8,3.2,-1.4,0.6,1.2,-0.6,1.2,1.8,-0.6
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,De'Aaron Fox,SA,WSH,0,active,18.5,3.8,5.3,1.5,31.5,18.4,15.0,3.4,3.6,3.2,0.4,6.0,5.9,0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Devin Vassell,SA,WSH,0,active,13.0,3.8,2.3,1.8,31.1,12.0,11.5,0.5,5.8,5.1,0.7,2.2,2.7,-0.5
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Dylan Harper,SA,WSH,0,active,9.6,3.1,3.5,0.8,26.1,14.8,14.5,0.3,3.6,3.6,0.0,4.4,4.4,0.0
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Harrison Barnes,SA,WSH,0,active,7.9,2.1,1.3,1.3,21.7,7.4,8.0,-0.6,1.2,1.9,-0.7,1.2,1.3,-0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Jordan McLaughlin,SA,WSH,0,active,2.5,1.0,1.3,0.4,7.5,2.2,2.3,-0.1,1.0,0.9,0.1,0.4,1.3,-0.9
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Julian Champagnie,SA,WSH,0,active,9.1,4.6,1.5,1.7,27.9,10.8,10.9,-0.1,6.6,6.1,0.5,2.4,1.9,0.5
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Keldon Johnson,SA,WSH,0,active,15.0,4.6,1.6,1.5,24.2,14.6,15.1,-0.5,6.2,4.9,1.3,1.0,1.6,-0.6
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Luke Kornet,SA,WSH,0,active,4.9,3.9,1.5,0.1,21.1,7.6,5.9,1.7,4.8,5.5,-0.7,2.8,2.1,0.7
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Stephon Castle,SA,WSH,0,active,15.8,4.8,6.7,1.1,34.1,19.0,17.7,1.3,6.8,6.2,0.6,9.6,9.3,0.3
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Tobias Harris,SA,WSH,0,active,12.2,5.0,2.4,1.1,22.5,10.2,13.0,-2.8,4.0,4.9,-0.9,2.4,3.6,-1.2
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Victor Wembanyama,SA,WSH,0,active,23.2,11.9,3.5,1.5,28.8,31.2,27.3,3.9,14.4,13.0,1.4,4.2,3.8,0.4
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Alex Sarr,WSH,SA,1,active,12.7,6.0,2.4,1.2,21.6,12.8,12.2,0.6,4.6,6.0,-1.4,2.2,2.6,-0.4
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Anthony Gill,WSH,SA,1,active,8.2,2.6,1.5,0.4,30.2,11.0,11.7,-0.7,3.4,3.8,-0.4,2.0,2.5,-0.5
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Bilal Coulibaly,WSH,SA,1,active,10.9,3.8,2.1,1.1,22.2,13.6,14.6,-1.0,3.8,4.2,-0.4,1.4,2.1,-0.7
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Bub Carrington,WSH,SA,1,active,9.2,2.7,4.0,1.7,26.4,16.0,13.7,2.3,2.2,1.9,0.3,4.6,4.9,-0.3
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Deandre Ayton,WSH,SA,1,active,12.2,6.6,0.9,0.1,24.3,11.0,11.6,-0.6,3.6,6.3,-2.7,0.4,0.5,-0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Draymond Green,WSH,SA,1,active,7.9,5.5,5.6,1.0,27.7,6.4,8.2,-1.8,5.6,5.4,0.2,7.0,6.6,0.4
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Jamir Watkins,WSH,SA,1,active,7.0,3.8,1.4,1.0,28.4,12.6,9.7,2.9,5.8,5.0,0.8,1.6,1.7,-0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Justin Champagnie,WSH,SA,1,active,7.4,4.0,1.2,0.8,22.8,12.6,11.0,1.6,7.4,5.5,1.9,1.6,1.6,0.0
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Khris Middleton,WSH,SA,1,active,7.0,2.6,2.2,1.1,18.3,5.6,6.6,-1.0,2.2,2.7,-0.5,1.8,2.0,-0.2
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Kristaps Porzingis,WSH,SA,1,active,17.7,6.4,2.2,1.6,26.5,17.4,17.2,0.2,6.6,5.8,0.8,2.2,2.4,-0.2
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Kyshawn George,WSH,SA,1,active,9.4,3.1,2.6,1.1,19.3,12.2,11.1,1.1,3.0,2.6,0.4,1.6,2.5,-0.9
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Moses Moody,WSH,SA,1,active,9.8,3.0,1.7,1.9,30.2,16.6,15.7,0.9,4.0,4.0,0.0,3.0,2.5,0.5
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Trae Young,WSH,SA,1,active,16.6,2.3,7.6,1.8,22.6,12.8,16.5,-3.7,2.6,1.9,0.7,7.2,7.7,-0.5
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Tre Johnson,WSH,SA,1,active,10.6,2.5,1.9,1.7,23.4,10.6,11.3,-0.7,3.2,2.9,0.3,1.8,1.7,0.1
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Tre Mann,WSH,SA,1,active,3.5,1.0,0.8,0.5,3.7,2.4,2.3,0.1,0.6,0.3,0.3,0.4,0.4,0.0
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Tristan Vukcevic,WSH,SA,1,active,7.5,2.9,0.8,1.2,17.6,12.8,12.0,0.8,3.4,3.9,-0.5,0.6,0.8,-0.2
+2027-01-01,San Antonio Spurs at Washington Wizards,2027-01-01T22:00Z,Will Riley,WSH,SA,1,active,14.2,3.4,2.7,1.3,33.5,20.4,19.5,0.9,5.4,4.6,0.8,3.6,3.4,0.2
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Aaron Gordon,LAC,TOR,0,active,14.5,5.0,2.3,1.1,31.3,15.4,14.4,1.0,6.0,5.2,0.8,2.8,2.6,0.2
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Bradley Beal,LAC,TOR,0,active,11.0,2.2,2.8,1.4,20.2,7.4,10.7,-3.3,1.0,1.8,-0.8,1.4,2.8,-1.4
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Brandon Ingram,LAC,TOR,0,active,19.9,4.9,4.0,1.2,32.0,21.8,18.7,3.1,5.4,4.9,0.5,5.0,3.4,1.6
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Brook Lopez,LAC,TOR,0,active,11.2,4.9,1.5,1.5,26.9,12.2,13.6,-1.4,6.2,6.2,0.0,2.0,2.0,0.0
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Cam Christie,LAC,TOR,0,active,2.3,1.1,0.5,0.2,4.6,0.8,2.1,-1.3,0.8,1.2,-0.4,0.2,0.5,-0.3
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Darius Garland,LAC,TOR,0,active,18.3,2.5,5.7,2.2,31.8,17.2,21.1,-3.9,2.8,2.5,0.3,4.8,6.3,-1.5
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Gradey Dick,LAC,TOR,0,active,4.4,1.2,0.6,0.6,5.0,3.6,4.2,-0.6,1.0,1.1,-0.1,0.2,0.8,-0.6
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Isaiah Jackson,LAC,TOR,0,active,6.0,3.8,1.0,0.1,18.6,10.2,8.9,1.3,5.6,5.3,0.3,1.6,1.7,-0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Jalen Pickett,LAC,TOR,0,active,3.3,1.0,1.1,0.6,7.9,3.6,3.7,-0.1,0.8,0.9,-0.1,1.0,1.0,0.0
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Jordan Miller,LAC,TOR,0,active,7.1,1.8,1.8,0.7,25.3,12.0,10.6,1.4,2.4,2.6,-0.2,2.6,2.6,0.0
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Kobe Sanders,LAC,TOR,0,active,5.9,1.7,1.2,1.0,18.4,11.0,9.0,2.0,1.6,1.1,0.5,1.2,1.3,-0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Max Strus,LAC,TOR,0,active,9.2,3.7,2.1,2.1,25.1,9.8,10.0,-0.2,4.2,5.2,-1.0,2.0,2.1,-0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Yanic Konan Niederhauser,LAC,TOR,0,active,4.5,3.6,0.7,0.1,19.0,8.2,6.5,1.7,6.0,4.7,1.3,0.2,0.4,-0.2
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Zeke Nnaji,LAC,TOR,0,active,2.6,1.7,0.5,0.4,7.6,1.4,1.8,-0.4,2.0,2.1,-0.1,0.6,0.5,0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Alijah Martin,TOR,LAC,1,active,2.4,1.0,0.4,0.4,5.7,1.6,1.6,0.0,1.2,0.8,0.4,0.4,0.2,0.2
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Collin Murray-Boyles,TOR,LAC,1,active,8.0,4.3,1.3,0.1,21.6,14.8,12.0,2.8,5.8,5.5,0.3,2.0,1.2,0.8
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Immanuel Quickley,TOR,LAC,1,active,12.1,3.2,3.9,1.7,25.0,10.0,12.0,-2.0,3.2,3.3,-0.1,4.8,4.9,-0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Ja'Kobe Walter,TOR,LAC,1,active,7.5,3.0,1.4,1.4,27.9,10.8,9.9,0.9,4.4,3.8,0.6,1.6,1.9,-0.3
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Jakob Poeltl,TOR,LAC,1,active,10.1,5.6,1.8,0.1,20.9,9.8,11.9,-2.1,4.0,5.3,-1.3,1.8,1.8,0.0
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Jamal Shead,TOR,LAC,1,active,6.3,1.3,4.4,0.9,24.1,6.8,7.6,-0.8,0.8,0.7,0.1,5.4,6.8,-1.4
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Jamison Battle,TOR,LAC,1,active,3.0,1.0,0.4,0.5,3.4,2.2,4.1,-1.9,0.4,1.5,-1.1,0.4,0.5,-0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Kawhi Leonard,TOR,LAC,1,active,22.9,5.9,3.3,2.0,31.3,25.4,26.4,-1.0,6.4,6.2,0.2,3.4,3.3,0.1
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Kevin McCullar Jr.,TOR,LAC,1,active,2.1,1.0,0.5,0.2,3.2,1.2,0.8,0.4,0.6,0.6,0.0,0.0,0.4,-0.4
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Kyle Anderson,TOR,LAC,1,active,4.8,3.2,2.6,0.1,19.2,4.8,3.9,0.9,3.8,3.5,0.3,3.2,2.9,0.3
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Malachi Smith,TOR,LAC,1,active,7.5,3.2,2.6,1.1,31.5,11.6,10.2,1.4,5.4,3.7,1.7,4.6,3.4,1.2
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,RJ Barrett,TOR,LAC,1,active,19.9,4.8,3.4,1.5,33.2,19.6,20.3,-0.7,5.4,5.0,0.4,3.8,3.8,0.0
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Scottie Barnes,TOR,LAC,1,active,15.9,5.7,5.8,0.7,28.7,14.6,14.7,-0.1,5.0,5.0,0.0,5.2,8.7,-3.5
+2027-01-01,LA Clippers at Toronto Raptors,2027-01-02T00:30Z,Trayce Jackson-Davis,TOR,LAC,1,active,2.7,1.8,0.6,0.1,4.6,2.0,1.5,0.5,0.6,1.4,-0.8,0.4,0.5,-0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Ausar Thompson,DET,ORL,1,active,8.2,5.1,2.8,0.1,26.9,10.2,9.9,0.3,5.2,5.4,-0.2,5.4,4.2,1.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Cade Cunningham,DET,ORL,1,active,19.2,4.5,8.5,1.4,25.2,16.6,17.4,-0.8,4.0,3.9,0.1,8.2,10.1,-1.9
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Chaz Lanier,DET,ORL,1,active,2.7,1.0,0.5,0.6,7.5,1.0,1.3,-0.3,0.6,0.4,0.2,0.4,0.3,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Daniss Jenkins,DET,ORL,1,active,10.8,2.8,5.4,1.0,27.8,15.0,16.2,-1.2,3.4,3.9,-0.5,7.6,7.2,0.4
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Duncan Robinson,DET,ORL,1,active,10.1,2.0,1.8,2.3,26.1,16.8,14.8,2.0,2.2,2.6,-0.4,2.2,2.3,-0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Elijah Harkless,DET,ORL,1,active,8.9,2.2,3.0,1.4,34.4,13.6,12.0,1.6,3.0,2.8,0.2,5.4,4.2,1.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Isaac Jones,DET,ORL,1,active,2.1,1.2,0.4,0.1,2.3,1.0,1.1,-0.1,0.6,1.2,-0.6,0.0,0.2,-0.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Isaiah Joe,DET,ORL,1,active,7.1,1.3,0.7,1.8,13.8,11.2,10.7,0.5,1.2,1.8,-0.6,0.2,0.9,-0.7
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jalen Duren,DET,ORL,1,active,16.5,10.1,2.7,0.1,31.7,21.6,21.7,-0.1,9.6,10.2,-0.6,3.4,3.6,-0.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Javonte Green,DET,ORL,1,active,5.7,3.1,0.7,0.9,18.0,8.2,8.1,0.1,4.0,3.4,0.6,0.4,0.8,-0.4
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,John Collins,DET,ORL,1,active,13.3,5.7,1.2,0.9,23.2,12.8,11.6,1.2,5.6,5.1,0.5,1.2,1.1,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Kevin Huerter,DET,ORL,1,active,9.5,2.8,2.3,1.5,23.0,9.4,11.2,-1.8,3.4,3.1,0.3,3.8,3.3,0.5
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Paul Reed,DET,ORL,1,active,6.1,3.7,0.9,0.2,14.1,7.4,9.4,-2.0,5.4,4.9,0.5,0.8,1.6,-0.8
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Ronald Holland II,DET,ORL,1,active,6.0,2.8,0.9,0.7,19.3,11.0,7.7,3.3,2.8,2.9,-0.1,0.6,0.9,-0.3
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Taurean Prince,DET,ORL,1,active,8.3,3.4,2.1,2.0,29.4,17.2,13.3,3.9,5.2,4.9,0.3,3.2,3.0,0.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Tolu Smith,DET,ORL,1,active,2.9,2.9,0.6,0.1,7.2,2.8,3.4,-0.6,2.2,3.2,-1.0,1.0,0.9,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Alex Morales,ORL,DET,0,active,2.6,1.2,1.0,0.1,5.9,2.7,2.7,0.0,1.0,1.0,0.0,1.3,1.3,0.0
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Anthony Black,ORL,DET,0,active,7.3,2.3,2.0,1.0,15.0,7.4,9.4,-2.0,2.6,2.7,-0.1,1.8,2.3,-0.5
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Colin Castleton,ORL,DET,0,active,3.7,3.1,0.7,0.2,13.8,5.6,4.7,0.9,3.2,5.1,-1.9,0.2,1.2,-1.0
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Desmond Bane,ORL,DET,0,active,18.9,4.3,4.0,1.8,29.2,19.8,19.1,0.7,4.2,3.9,0.3,4.0,3.8,0.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Franz Wagner,ORL,DET,0,active,15.4,3.2,2.9,1.2,20.1,16.6,14.1,2.5,2.4,3.0,-0.6,2.2,2.5,-0.3
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Goga Bitadze,ORL,DET,0,active,5.6,4.2,1.2,0.1,18.0,9.2,6.9,2.3,8.4,5.7,2.7,2.0,1.5,0.5
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jalen Suggs,ORL,DET,0,active,10.9,3.1,4.5,1.6,28.6,13.0,12.7,0.3,3.0,3.9,-0.9,7.4,6.8,0.6
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jamal Cain,ORL,DET,0,active,6.4,2.8,1.0,0.8,20.1,9.4,10.4,-1.0,4.2,3.7,0.5,2.0,1.6,0.4
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jase Richardson,ORL,DET,0,active,2.7,1.1,0.8,0.4,7.4,1.4,2.9,-1.5,1.4,1.0,0.4,0.8,0.9,-0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jevon Carter,ORL,DET,0,active,5.3,1.4,1.6,1.1,19.1,6.8,6.6,0.2,2.2,1.6,0.6,2.4,2.2,0.2
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Jonathan Isaac,ORL,DET,0,active,2.9,2.5,0.5,0.2,11.6,2.2,1.5,0.7,2.4,2.3,0.1,0.8,0.7,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Kevin Porter Jr.,ORL,DET,0,active,13.9,4.0,4.8,0.9,29.3,10.6,16.3,-5.7,6.0,5.2,0.8,5.6,6.4,-0.8
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Nikola Vucevic,ORL,DET,0,active,8.9,5.5,2.0,1.2,15.4,4.6,8.2,-3.6,4.0,6.0,-2.0,1.2,2.0,-0.8
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Noah Penda,ORL,DET,0,active,2.4,1.5,0.8,0.4,5.9,0.6,1.3,-0.7,1.2,1.4,-0.2,1.0,1.1,-0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Paolo Banchero,ORL,DET,0,active,21.0,7.2,4.8,1.2,32.4,19.6,20.3,-0.7,9.0,8.2,0.8,5.4,5.3,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Tristan da Silva,ORL,DET,0,active,7.8,3.0,1.7,1.2,23.9,9.4,11.3,-1.9,3.4,3.3,0.1,2.4,2.3,0.1
+2027-01-01,Orlando Magic at Detroit Pistons,2027-01-02T00:30Z,Wendell Carter Jr.,ORL,DET,0,active,11.1,6.3,1.5,0.8,26.0,13.6,12.6,1.0,5.4,6.5,-1.1,1.6,1.1,0.5
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,AJ Green,MIL,PHI,1,active,8.5,2.9,2.0,2.4,33.3,17.8,14.8,3.0,3.4,4.1,-0.7,2.6,2.8,-0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Caris LeVert,MIL,PHI,1,active,7.6,2.4,2.6,0.9,17.4,7.8,7.4,0.4,2.0,2.6,-0.6,2.4,2.9,-0.5
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Cormac Ryan,MIL,PHI,1,active,10.3,2.0,1.5,1.7,30.6,18.0,13.5,4.5,3.0,1.8,1.2,2.0,1.5,0.5
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Jaime Jaquez Jr.,MIL,PHI,1,active,11.5,3.9,3.3,1.1,29.6,19.0,16.8,2.2,5.0,4.5,0.5,4.2,4.2,0.0
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Jericho Sims,MIL,PHI,1,active,6.2,5.7,2.5,0.1,29.4,9.8,9.1,0.7,7.4,8.7,-1.3,5.6,3.8,1.8
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Kam Jones,MIL,PHI,1,active,4.6,1.7,3.1,0.7,21.4,4.4,3.9,0.5,3.0,2.1,0.9,5.6,4.7,0.9
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Kasparas Jakucionis,MIL,PHI,1,active,4.8,1.9,2.1,1.1,18.0,7.0,6.6,0.4,1.8,2.2,-0.4,3.4,3.1,0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Kel'el Ware,MIL,PHI,1,active,8.5,6.7,1.2,0.9,19.6,11.2,10.0,1.2,8.2,7.6,0.6,1.6,1.8,-0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Kyle Kuzma,MIL,PHI,1,active,13.6,4.9,2.8,1.5,22.5,13.8,12.9,0.9,4.8,3.7,1.1,2.8,2.9,-0.1
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Myles Turner,MIL,PHI,1,active,11.6,5.4,1.1,1.5,23.0,11.0,9.3,1.7,5.2,4.6,0.6,0.6,0.9,-0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Ousmane Dieng,MIL,PHI,1,active,9.9,4.1,3.2,1.3,29.9,13.0,14.7,-1.7,6.0,5.9,0.1,5.2,5.4,-0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Pete Nance,MIL,PHI,1,active,6.9,3.3,1.7,1.2,27.6,12.2,9.3,2.9,5.0,4.8,0.2,2.8,2.5,0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Ryan Rollins,MIL,PHI,1,active,15.1,3.3,4.1,1.9,30.2,21.8,21.1,0.7,4.0,4.1,-0.1,5.4,5.8,-0.4
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Tyler Herro,MIL,PHI,1,active,19.0,4.5,3.9,2.4,35.2,21.6,20.1,1.5,3.8,4.3,-0.5,4.8,4.4,0.4
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Adem Bona,PHI,MIL,0,active,3.9,3.3,0.7,0.1,16.8,6.0,5.7,0.3,3.4,3.8,-0.4,0.8,0.7,0.1
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Anfernee Simons,PHI,MIL,0,active,16.4,2.5,3.4,2.7,31.2,17.4,17.5,-0.1,3.0,2.6,0.4,3.6,2.7,0.9
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Ariel Hukporti,PHI,MIL,0,active,2.9,2.3,0.6,0.1,7.3,4.2,2.3,1.9,3.2,2.5,0.7,0.8,0.6,0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Caleb Love,PHI,MIL,0,active,6.9,1.1,1.9,1.4,10.6,6.0,8.0,-2.0,0.0,1.0,-1.0,2.2,2.4,-0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Dean Wade,PHI,MIL,0,active,4.9,3.2,1.1,1.1,21.6,5.2,6.1,-0.9,3.8,4.2,-0.4,1.8,1.2,0.6
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Dominick Barlow,PHI,MIL,0,active,4.8,3.3,1.0,0.2,22.5,5.0,4.7,0.3,6.2,5.2,1.0,0.6,1.4,-0.8
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Jabari Walker,PHI,MIL,0,active,3.0,1.8,0.5,0.4,5.7,1.8,4.0,-2.2,1.6,1.9,-0.3,0.4,0.7,-0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Jaylen Brown,PHI,MIL,0,active,27.2,5.9,4.2,1.8,37.2,31.8,32.2,-0.4,6.2,6.5,-0.3,5.2,5.5,-0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Joel Embiid,PHI,MIL,0,active,28.3,8.4,4.0,1.3,32.6,27.0,29.4,-2.4,8.6,8.1,0.5,4.6,4.5,0.1
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Justin Edwards,PHI,MIL,0,active,4.0,1.1,0.7,0.7,10.6,2.6,4.3,-1.7,0.8,0.5,0.3,0.4,0.6,-0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Kentavious Caldwell-Pope,PHI,MIL,0,active,8.9,2.2,1.9,1.1,22.9,11.4,9.2,2.2,2.4,2.7,-0.3,1.6,2.1,-0.5
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,LeBron James,PHI,MIL,0,active,21.9,7.0,7.8,1.3,31.6,22.2,19.3,2.9,6.8,7.4,-0.6,9.2,8.9,0.3
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Rayan Rupert,PHI,MIL,0,active,8.7,4.3,1.8,1.2,32.7,13.4,12.2,1.2,7.0,6.1,0.9,3.8,2.3,1.5
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Tacko Fall,PHI,MIL,0,active,2.4,2.5,0.4,0.1,7.6,2.0,1.3,0.7,3.4,2.4,1.0,0.4,0.2,0.2
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,Tyrese Maxey,PHI,MIL,0,active,23.0,3.2,5.1,2.3,35.7,23.0,24.8,-1.8,4.2,4.1,0.1,5.4,6.4,-1.0
+2027-01-01,Philadelphia 76ers at Milwaukee Bucks,2027-01-02T01:00Z,VJ Edgecombe,PHI,MIL,0,active,14.4,5.0,4.0,1.8,38.3,15.4,18.3,-2.9,6.2,5.2,1.0,4.0,4.8,-0.8
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Caleb Martin,DAL,HOU,0,active,4.4,2.4,0.8,0.6,14.4,2.6,6.0,-3.4,2.8,2.7,0.1,0.6,0.8,-0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Cooper Flagg,DAL,HOU,0,active,23.6,6.6,4.4,1.1,33.8,33.0,27.8,5.2,8.0,6.9,1.1,5.0,4.7,0.3
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Daniel Gafford,DAL,HOU,0,active,11.2,7.2,1.2,0.1,22.3,12.4,15.5,-3.1,7.0,9.1,-2.1,1.8,1.5,0.3
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Dereck Lively II,DAL,HOU,0,active,4.7,5.0,1.2,0.1,17.3,4.4,4.8,-0.4,6.2,5.2,1.0,1.6,1.2,0.4
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Jett Howard,DAL,HOU,0,active,4.3,1.2,0.7,0.8,13.6,6.6,6.4,0.2,1.0,1.3,-0.3,0.8,0.6,0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Kyrie Irving,DAL,HOU,0,active,25.2,4.7,4.2,2.5,36.9,28.6,28.1,0.5,5.6,5.8,-0.2,4.0,4.1,-0.1
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Marcus Sasser,DAL,HOU,0,active,3.9,0.9,1.8,0.8,8.8,2.4,4.1,-1.7,1.0,1.0,0.0,1.4,2.2,-0.8
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Max Christie,DAL,HOU,0,active,8.6,2.6,1.4,1.5,29.1,13.6,10.3,3.3,2.8,2.7,0.1,2.0,1.6,0.4
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Moussa Cisse,DAL,HOU,0,active,4.5,5.4,0.7,0.1,21.8,6.4,4.9,1.5,9.8,7.3,2.5,0.2,0.2,0.0
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Naji Marshall,DAL,HOU,0,active,13.8,4.1,3.3,0.9,30.4,15.8,18.5,-2.7,4.6,4.8,-0.2,4.4,4.7,-0.3
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,P.J. Washington,DAL,HOU,0,active,13.7,6.3,1.4,1.5,32.6,15.4,14.3,1.1,7.6,7.9,-0.3,0.8,1.2,-0.4
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Santi Aldama,DAL,HOU,0,active,10.9,5.2,2.1,1.2,28.8,14.8,13.3,1.5,6.4,6.7,-0.3,3.2,3.0,0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Walter Clayton Jr.,DAL,HOU,0,active,6.7,2.0,4.0,1.2,26.2,11.6,10.6,1.0,2.2,2.3,-0.1,6.6,5.0,1.6
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Zaccharie Risacher,DAL,HOU,0,active,5.4,2.6,0.6,1.1,13.3,4.4,7.1,-2.7,2.4,2.9,-0.5,0.4,0.2,0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Alperen Sengun,HOU,DAL,1,active,18.2,7.8,4.2,0.7,30.7,17.6,21.4,-3.8,9.0,9.0,0.0,5.2,6.3,-1.1
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Amen Thompson,HOU,DAL,1,active,15.5,6.7,4.2,0.3,37.4,19.6,18.1,1.5,7.0,6.7,0.3,5.8,5.6,0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Bogdan Bogdanovic,HOU,DAL,1,active,5.8,1.7,1.3,1.0,11.7,4.8,4.5,0.3,1.8,1.6,0.2,1.4,1.4,0.0
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Clint Capela,HOU,DAL,1,active,3.8,4.5,0.6,0.1,9.3,1.8,1.9,-0.1,2.4,4.2,-1.8,0.6,0.7,-0.1
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Fred VanVleet,HOU,DAL,1,active,13.6,3.1,5.3,2.5,34.9,8.0,12.7,-4.7,1.6,2.8,-1.2,6.2,5.0,1.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Isaiah Crawford,HOU,DAL,1,active,2.2,1.0,0.5,0.4,5.5,1.4,1.7,-0.3,0.8,1.0,-0.2,0.2,0.4,-0.2
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Jabari Smith Jr.,HOU,DAL,1,active,15.0,6.9,1.5,2.0,32.1,18.4,17.0,1.4,6.4,7.5,-1.1,1.2,1.7,-0.5
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Jae'Sean Tate,HOU,DAL,1,active,3.1,1.9,0.9,0.2,7.9,2.2,2.4,-0.2,2.8,1.9,0.9,1.2,0.6,0.6
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Julian Phillips,HOU,DAL,1,active,2.6,0.8,0.4,0.5,7.3,1.6,1.9,-0.3,0.4,0.4,0.0,0.2,0.2,0.0
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Kevin Durant,HOU,DAL,1,active,24.0,5.7,4.9,2.0,35.9,25.6,27.0,-1.4,5.8,5.5,0.3,6.2,6.8,-0.6
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Marcus Smart,HOU,DAL,1,active,8.7,2.6,2.9,1.4,29.0,7.4,9.1,-1.7,2.2,2.3,-0.1,3.4,2.9,0.5
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Oscar Tshiebwe,HOU,DAL,1,active,6.7,7.7,1.1,0.1,22.2,11.0,10.1,0.9,10.0,8.8,1.2,1.2,1.7,-0.5
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Reed Sheppard,HOU,DAL,1,active,8.9,2.4,2.2,2.0,22.4,10.6,13.1,-2.5,2.0,3.4,-1.4,2.8,3.2,-0.4
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Steven Adams,HOU,DAL,1,active,5.1,7.5,1.5,0.1,25.8,5.0,5.6,-0.6,8.8,8.1,0.7,1.8,1.5,0.3
+2027-01-01,Dallas Mavericks at Houston Rockets,2027-01-02T01:30Z,Tari Eason,HOU,DAL,1,active,9.0,5.5,1.1,1.1,24.5,9.0,10.1,-1.1,5.4,6.0,-0.6,0.8,0.9,-0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Amari Williams,BOS,UTAH,0,active,2.0,1.6,0.4,0.1,4.0,1.2,0.8,0.4,1.8,1.9,-0.1,0.4,0.5,-0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Baylor Scheierman,BOS,UTAH,0,active,5.6,2.5,1.3,1.1,20.5,7.8,7.8,0.0,3.0,3.1,-0.1,1.2,1.8,-0.6
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Derrick White,BOS,UTAH,0,active,11.8,3.6,3.7,1.8,34.8,10.6,11.1,-0.5,3.8,4.1,-0.3,3.8,3.8,0.0
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Devin Carter,BOS,UTAH,0,active,9.8,3.5,2.7,1.2,29.0,15.6,14.8,0.8,5.6,4.9,0.7,4.0,3.6,0.4
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Hugo Gonzalez,BOS,UTAH,0,active,2.5,2.1,0.4,0.4,6.4,2.0,2.1,-0.1,1.8,2.4,-0.6,0.0,0.2,-0.2
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Jayson Tatum,BOS,UTAH,0,active,23.1,8.6,5.3,2.7,34.2,25.2,22.4,2.8,10.4,10.6,-0.2,7.8,5.5,2.3
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Jordan Walsh,BOS,UTAH,0,active,4.0,2.2,0.6,0.7,16.5,6.2,5.5,0.7,2.4,3.0,-0.6,0.6,0.9,-0.3
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Luka Garza,BOS,UTAH,0,active,6.3,3.5,0.8,0.7,16.8,10.0,11.0,-1.0,4.4,4.8,-0.4,1.2,1.0,0.2
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Mike Conley,BOS,UTAH,0,active,5.9,1.6,2.7,1.3,19.9,7.2,4.1,3.1,1.4,1.5,-0.1,2.6,2.9,-0.3
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Mitchell Robinson,BOS,UTAH,0,active,5.5,7.1,0.7,0.1,20.2,7.4,7.3,0.1,7.6,8.4,-0.8,0.4,0.6,-0.2
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Neemias Queta,BOS,UTAH,0,active,7.7,6.6,1.6,0.1,28.9,15.0,12.6,2.4,8.6,8.8,-0.2,2.8,2.4,0.4
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Paul George,BOS,UTAH,0,active,19.3,5.1,3.8,2.3,32.3,17.4,21.4,-4.0,4.8,5.4,-0.6,3.4,3.6,-0.2
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Payton Pritchard,BOS,UTAH,0,active,12.3,2.7,3.2,1.9,30.4,16.4,18.6,-2.2,2.8,3.2,-0.4,4.4,3.6,0.8
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Ron Harper Jr.,BOS,UTAH,0,active,3.2,1.1,0.5,0.6,6.8,2.8,4.1,-1.3,1.0,1.0,0.0,0.6,0.6,0.0
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Sam Hauser,BOS,UTAH,0,active,7.3,2.7,1.1,1.6,25.7,11.0,9.0,2.0,3.6,3.4,0.2,1.8,1.2,0.6
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Ace Bailey,UTAH,BOS,1,active,15.3,4.2,2.1,2.0,32.5,18.0,19.5,-1.5,4.6,5.4,-0.8,2.4,2.5,-0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Brice Sensabaugh,UTAH,BOS,1,active,16.3,3.2,2.9,2.0,32.2,23.6,24.4,-0.8,4.0,3.8,0.2,4.6,3.5,1.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Cam Thomas,UTAH,BOS,1,active,8.3,1.4,1.8,1.1,15.1,8.4,8.0,0.4,0.8,1.1,-0.3,2.8,2.2,0.6
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Chucky Hepburn,UTAH,BOS,1,active,7.5,3.3,1.5,0.8,,,,,,,,,,
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Harrison Ingram,UTAH,BOS,1,active,2.0,1.0,0.4,0.1,3.2,1.6,1.5,0.1,0.4,1.1,-0.7,0.2,0.4,-0.2
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Isaiah Collier,UTAH,BOS,1,active,12.0,2.3,6.1,0.7,25.5,18.4,17.5,0.9,2.6,2.2,0.4,6.6,6.1,0.5
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Jaren Jackson Jr.,UTAH,BOS,1,active,20.4,5.7,1.9,1.6,29.3,23.2,22.3,0.9,5.6,6.1,-0.5,2.8,2.1,0.7
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Jaxson Hayes,UTAH,BOS,1,active,7.0,3.4,0.9,0.1,24.1,13.2,9.2,4.0,5.8,4.7,1.1,0.8,0.7,0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Josh Green,UTAH,BOS,1,active,3.0,1.0,0.6,0.6,10.2,1.8,2.0,-0.2,0.8,0.4,0.4,0.4,0.5,-0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Josh Okogie,UTAH,BOS,1,active,3.6,2.1,0.8,0.5,16.3,3.2,2.6,0.6,3.4,2.0,1.4,1.2,1.1,0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Jusuf Nurkic,UTAH,BOS,1,active,12.0,9.5,3.8,0.6,26.8,10.4,13.1,-2.7,11.6,12.8,-1.2,5.0,6.1,-1.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Keyonte George,UTAH,BOS,1,active,17.9,3.0,3.9,1.9,27.4,24.0,21.2,2.8,2.0,2.7,-0.7,2.8,3.9,-1.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Kyle Filipowski,UTAH,BOS,1,active,12.8,6.9,2.7,1.3,30.2,21.6,17.4,4.2,10.4,8.5,1.9,3.8,3.7,0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Lauri Markkanen,UTAH,BOS,1,active,21.1,6.6,1.8,2.1,24.2,21.6,23.3,-1.7,6.0,6.8,-0.8,1.6,2.2,-0.6
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Mo Bamba,UTAH,BOS,1,active,3.4,4.1,0.5,0.5,9.3,2.4,3.2,-0.8,4.0,4.4,-0.4,0.4,0.5,-0.1
+2027-01-01,Boston Celtics at Utah Jazz,2027-01-02T02:30Z,Svi Mykhailiuk,UTAH,BOS,1,active,6.3,1.5,1.2,1.3,15.5,12.0,10.5,1.5,1.6,2.0,-0.4,2.0,1.6,0.4
